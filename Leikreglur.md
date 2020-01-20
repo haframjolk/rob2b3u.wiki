@@ -31,4 +31,4 @@ Hver VEX Robotics keppni inniheldur eftirfarandi hluti:
 
 ![Turnarnir](img/bing.png)
 
-    ![Skiptingar á svæðum vallarins eftir liðum](img/bong.png)
+![Skiptingar á svæðum vallarins eftir liðum](img/bong.png)
