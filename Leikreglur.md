@@ -1,1 +1,1 @@
-Welcome to the rob2b3u wiki!
+![https://gyazo.com/3a7667103123eee4c77d69918987efdb](https://gyazo.com/3a7667103123eee4c77d69918987efdb)
