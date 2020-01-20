@@ -20,13 +20,21 @@ Leikir eru spilaðir á velli eins og er sett upp nákvæmlega á myndinni. Bæ�
 ## Það sem er á vellinum... nákvæmlega
 
 Hver VEX Robotics keppni inniheldur eftirfarandi hluti:
+
 • 66 kubba
+
 • 22 appelsínugula kubba, meðalannars 2 kubba sem eru notaðir sem gefins fyrir rauða liðið
+
 • 22 grænir kubbar, meðalannars 2 kubbar sem eru notaðir sem gefins fyrir bláa liðið
+
 • 22 fjólubláir kubbar, meðalannars 2 sem eru gefnir sem bonus fyrir að vinna skjálfkeyrðu umferðina
+
 • 4 Mörk, 2 fyrir hvert bandalag, sem eru notuð til að skoða mörk
+
 • 7 turnar, mismunandi á hæð, notaðir til að setja kubba í
+
 • 2 bandalags turnar, 1 á hvert bandalag, sem má aðeins vera notaður af því bandalagi
+
 • 5 almennir turnar
 
 ![Turnarnir](img/bing.png)
