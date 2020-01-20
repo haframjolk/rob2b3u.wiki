@@ -16,4 +16,4 @@ Leikir eru spilaðir á velli eins og er sett upp nákvæmlega á myndinni. Bæ�
 
 Það eru veitt auka stig fyrir að vinna sjálfkeyrðu umferðina.
 
-![Völlurinn sem er keppt á að ofan](img/topField.jpg)
+![Völlurinn sem er keppt á að ofan](img/topField.png)
