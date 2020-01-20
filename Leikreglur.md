@@ -28,3 +28,7 @@ Hver VEX Robotics keppni inniheldur eftirfarandi hluti:
 • 7 turnar, mismunandi á hæð, notaðir til að setja kubba í
 • 2 bandalags turnar, 1 á hvert bandalag, sem má aðeins vera notaður af því bandalagi
 • 5 almennir turnar
+
+![Turnarnir](img/bing.png)
+
+![Skiptingar á svæðum vallarins eftir liðum](img/bong.png)
