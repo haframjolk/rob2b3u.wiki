@@ -40,3 +40,37 @@ Hver VEX Robotics keppni inniheldur eftirfarandi hluti:
 ![Turnarnir](img/bing.png)
 
 ![Skiptingar á svæðum vallarins eftir liðum](img/bong.png)
+
+## Leikhugtök útskýrð
+
+**Bandalag** - lið sett saman af tveim liðum sem að spila saman í leiknum.
+
+**Bandalags Svæði** - Svæðið þar sem meðlimir hvers bandalags eiga að vera á meðan keppnini stendur.
+
+**Bónus stig fyrir Sjálfkeyrðu umferðina** - Auka stig sem að eru veitt því bandalagi sem að endar með flest stig í enda sjálfkeyrðu umferðina. Auka stigin eru 6 talsins og eru bætt við lokastigin í enda leiksins og 2 *Match Loads* sem mega vera bætt við hvenær sem er á meðan fjarstýrðu umferðinni stendur.
+
+**Miðju lína** - Tvær hvítar línur sem ná yfir allan völlin í miðju sem að vélmennin mega ekki keyra yfir í sjálfkeyrðu umferðinni.
+
+**Sjálfkeyrða umferðin** - 15s umferð þar sem vélmennin keyra samkvæmt skynjurum og kóða sem að nemendur búa til fyrir keppnina.
+
+**Veggurinn** - 50.8mm víður, 25.4mm hár, veggur sem að nær í kringum mörkin og allt sem því tengist.
+
+![Veggurinn](img/wall.png)
+
+**Kubbur** - plast-kubbur sem er tómur að innan, með víddina 139.7mm, kubburinn getur verið settur í turna eða í mörk.
+
+![Kubbur](img/cube.png)
+
+**Refsing** - Refsing sem veitt er liði sem að hefur brotið á einhverri reglu leiksins. Lið sem að hlýtur refsingu má ekki nota vélmennið sitt restina af leiknum og meðlimir liðsins þurfa að setja fjarstýringarnar sýnar á gólfið.
+
+**Bann við að spila** - Refsins sem er veitt liði eftir leikinn fyrir að brjóta reglu. Lið sem fær bann fær 0 stig í öllum flokkum. Þegar lið fær bann í *Elimination match* er allt bandalagið bannað og fær sjálfkrafa tap fyrir leikinn. Ef að dómaranum finnst það þá má hann banna lið í allri keppninni ef að liðið hefur brotið nógu margar reglur að honum finnist það viðeigandi.
+
+**Meðlimir liðs** - Það eru 3 meðlimir í hverju liði sem mega vera í bandalagssvæðinu fyrir hvert lið. Bara meðlimir liðs mega stýra vélmönnunum á meðan leiknum stendur og/eða höndla vélmennin ef þarf (G9). Fullorðnir mega ekki vera meðlimir í liði (G6).
+
+**Fjarstýrða umferðin** - 01:45 mínútna umferð þar sem meðlimir hvers liðs stýra sýnum vélmennum og reyna að fá sem flest stig.
+
+**Flæking** - Staða á vélmenni. Vélmenni er *flækt* ef það er að grípa í eða er fast við annað vélmenni. Sjá reglugerð (G16)
+
+**Vallarhlutir** - Frauðplast völlurinn, veggurinn, hvíta línan, turnarnir, veggir og allar aðrar byggingar og hlutir sem eru partur af leikinum.
+
+**Mark** - Eitt af fjórum stöðum inni á vellinum þar sem vélmenni geta skorað kubba. Veggurinn eða utan veggsins er ekki talið með sem mark.
