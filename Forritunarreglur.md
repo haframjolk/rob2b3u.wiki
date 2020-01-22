@@ -1,0 +1,102 @@
+## Breytur
+
+Breytur skulu nefndar lýsandi nöfnum á ensku og skal notast við `camelCase` þar sem öll orð nema það fyrsta er látið byrja á hástaf. Nöfn á föstum (`const` eða `#define`) skulu vera alfarið í hástöfum og með undirstriki (`_`) milli orða.
+
+## Föll
+
+Föll lúta sömu nafnareglum og breytur. Hvert fall skal aðeins gera einn hlut og gera hann vel. Tilgangur falla á að koma fram í nafninu og þau eiga ekki að hafa neinar óvæntar hliðarverkanir.
+
+## Klasar
+
+Klasar skulu nefndir lýsandi nöfnum á ensku og notast við `PascalCase` þar sem öll orð byrja á hástaf. Klasar skulu hafa smiði (constructors) sem taka við þeim gögnum sem ætlast er til að klasarnir innihaldi, auk `default constructor` sem núllstillir öll eigindi séu engin gögn sett inn. Notast skal við falin (`private`) eigindi og fela innri virkni frá utanaðkomandi kóða. Heiti á `private` eigindum skulu byrja á undirstriki (`_`). Notast skal við `getter`/`setter` aðferðir til að lesa og skrifa í klasabreytur. Dæmi:
+
+```cpp
+class MyClass {
+private:
+    int _a;
+    int _b;
+public:
+    MyClass() : _a(0), _b(0) {}
+    MyClass(int a, int b) : _a(a), _b(b) {}
+    int getA() {
+        return this->_a;
+    }
+    int getB() {
+        return this->_b;
+    }
+    void setA(int a) {
+        this->_a = a;
+    }
+    void setB(int b) {
+        this->_b = b;
+    }
+};
+```
+
+## Kóðauppsetning
+
+### Slaufusvigar
+
+Opnun slaufusviga sem afmarka kóðablokkir skal rita í sömu línu og `if`-setningar, lykkjusetningar, skilgreiningar falla, klasa, struct o.s.frv. Sviganum skal loka á nýrri línu. Dæmi:
+
+```cpp
+struct MyStruct {
+    int a;
+    int b;
+};
+
+int main(int argc, const char * argv[]) {
+    int a = 5;
+
+    if (a == 5) {
+        std::cout << "a is equal to 5\n";
+    } else if (a == 3) {
+        std::cout << "a is equal to 3\n";
+    } else {
+        std::cout << "a is not equal to 5 or 3\n";
+    }
+
+    for (int i = 0; i < a; i++) {
+        std::cout << i << '\n';
+    }
+}
+```
+
+### Inndráttur og bil
+
+Draga skal inn kóða sem tilheyrir kóðablokkum sem afmarkaðar eru af slaufusvigum. Einnig skal draga inn innihald `switch/case` setninga og skilgreiningar á klasabreytum en lykilorð svo sem `private` og `public` skal ekki draga inn. Einn inndráttur samanstendur af fjórum bilum. Ekki skal nota <kbd>Tab</kbd>-stafi fyrir inndrátt.
+
+```cpp
+int a = 5;
+switch (a) {
+    case 1:
+        doSomething();
+        break;
+    case 2:
+        doSomethingElse();
+        break;
+    default:
+        abortMission();
+}
+```
+
+Bil skal rita á undan svigum með skilyrðum í `if`-setningum, `switch`-setningum og lykkjum. Ekki skal rita bil á undan færibreytulistum falla. Dæmi:
+
+```cpp
+bool isEqualTo5(int n) {
+    return n == 5;
+}
+
+int main(int argc, const char * argv[]) {
+    int a = 5;
+
+    while (a != 5) {
+        a++;
+    }
+    if (isEqualTo5(a)) {
+        std::cout << "a is equal to 5\n";
+    } else {
+        std::cout << "a is not equal to 5\n";
+    }
+}
+```
