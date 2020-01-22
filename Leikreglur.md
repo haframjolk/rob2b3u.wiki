@@ -73,4 +73,4 @@ Hver VEX Robotics keppni inniheldur eftirfarandi hluti:
 
 **Vallarhlutir** - Frauðplast völlurinn, veggurinn, hvíta línan, turnarnir, veggir og allar aðrar byggingar og hlutir sem eru partur af leikinum.
 
-**Mark** - 
+**Mark** - Eitt af fjórum stöðum inni á vellinum þar sem vélmenni geta skorað kubba. Veggurinn eða utan veggsins er ekki talið með sem mark.
