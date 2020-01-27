@@ -1,3 +1,7 @@
+## Almennt
+
+Kóðinn í þessu verkefni er skrifaður í C++ og notast við VEXcode V5 Text þróunarumhverfið.
+
 ## Breytur
 
 Breytur skulu nefndar lýsandi nöfnum á ensku og skal notast við `camelCase` þar sem öll orð nema það fyrsta er látið byrja á hástaf. Nöfn á föstum (`const` eða `#define`) skulu vera alfarið í hástöfum og með undirstriki (`_`) milli orða. `Iterator`-breytur í lykkjum skulu kallaðar `i`. Sé um hreiðraðar lykkjur að ræða skal nota `j` í innri lykkjuna, þá `k` og svo koll af kolli í stafrófsröð.
