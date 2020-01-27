@@ -74,3 +74,27 @@ Hver VEX Robotics keppni inniheldur eftirfarandi hluti:
 **Vallarhlutir** - Frauðplast völlurinn, veggurinn, hvíta línan, turnarnir, veggir og allar aðrar byggingar og hlutir sem eru partur af leikinum.
 
 **Mark** - Eitt af fjórum stöðum inni á vellinum þar sem vélmenni geta skorað kubba. Veggurinn eða utan veggsins er ekki talið með sem mark.
+
+![Mörk](img/hoja.png)
+
+**Keppni** - Keppnin er samansetur af sjálfkeyrðri umferð og fjarstýrðri umferð eftir það og er samtals 02:00 minútur.
+
+**Match Load** - Einn af tveim fjólubláum kubbum sem geta verið bættir við keppnina hvenær sem er á meðan fjarstýrða umferðin er í gangi.
+
+**Hafa áhrif á keppnina** - Brot á reglu sem að dómarinn hefur dæmt. Brot á reglu er það að hafa áhrif á það einhvernveginn hvaða lið er að vinna í keppninni. Mörg brot á reglum keppninnar getur varið dæmt sem að hafa áhrif á keppnina.
+
+**Löglega skoraður kubbur** - Staða á kubbi. Kubbur er talin rétt skoraður í turn ef að einhver partur af honum er að brjóta jörðina sem er skilgreind af "Tower's placing line"
+
+*Aðeins einn kubbur getur verið staðsettur í turn, ef einhvernveginn tveir kubbar hafa verið löglega settir í turn verða þeir báðir ólöglegir*
+
+![Kubbar í turnum](img/sponni.png)
+
+**Placing line** - Lárétta hringlótta línan sem er liggur á körfunni ofan á turni.
+
+![Placing line](img/lonni.png)
+
+**Preload** - Kubbur, einn á hvern robot, sem verður að vera settur á völlinn svo að það uppfillir kröfurnar í (SG1)
+
+*Rauða bandalagið byrjar með appelsínugula preload en bláa bandalgið byrjar með græna.*
+
+**Varið svæði** - 
