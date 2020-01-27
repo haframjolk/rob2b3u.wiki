@@ -4,4 +4,4 @@
 
 ## 22. janúar 2020
 
-Í dag vann ég í að skrifa [forritunarreglur](Forritunarreglur.md).
+Í dag vann ég í að skrifa [forritunarreglur](Forritunarreglur).
