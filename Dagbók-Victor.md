@@ -1,0 +1,5 @@
+## 20. Jan
+Ég byrjaðiað þýða reglurnar hjá VEX Robotics keppninni.
+
+## 22. Jan
+Ég hélt áfram að þýða reglurnar hjá VEX Robotics keppninni.

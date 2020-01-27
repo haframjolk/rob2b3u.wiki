@@ -1,6 +1,14 @@
+## Almennt
+
+Kóðinn í þessu verkefni er skrifaður í C++ og notast við VEXcode V5 Text þróunarumhverfið.
+
 ## Breytur
 
-Breytur skulu nefndar lýsandi nöfnum á ensku og skal notast við `camelCase` þar sem öll orð nema það fyrsta er látið byrja á hástaf. Nöfn á föstum (`const` eða `#define`) skulu vera alfarið í hástöfum og með undirstriki (`_`) milli orða.
+Breytur skulu nefndar lýsandi nöfnum á ensku og skal notast við `camelCase` þar sem öll orð nema það fyrsta er látið byrja á hástaf. Nöfn á föstum (`const` eða `#define`) skulu vera alfarið í hástöfum og með undirstriki (`_`) milli orða. `Iterator`-breytur í lykkjum skulu kallaðar `i`. Sé um hreiðraðar lykkjur að ræða skal nota `j` í innri lykkjuna, þá `k` og svo koll af kolli í stafrófsröð.
+
+## Skynjarar
+
+Nöfn á skynjurum og tækjum sem tengd eru við VEX-heilann skulu rituð í `PascalCase` þar sem öll orð byrja á hástaf.
 
 ## Föll
 
@@ -33,11 +41,32 @@ public:
 };
 ```
 
+### Erfðir
+
+Erfi klasi frá öðrum klasa skal meginreglan gilda að nota `public` erfðir. Dæmi:
+
+```cpp
+class MyClass {
+private:
+    int _a;
+    int _b;
+public:
+    MyClass() : _a(0), _b(0) {}
+};
+
+class MySubclass: public MyClass {
+private:
+    int _c;
+public:
+    MySubclass() : MyClass(), _c(0) {}
+};
+```
+
 ## Kóðauppsetning
 
 ### Slaufusvigar
 
-Opnun slaufusviga sem afmarka kóðablokkir skal rita í sömu línu og `if`-setningar, lykkjusetningar, skilgreiningar falla, klasa, struct o.s.frv. Sviganum skal loka á nýrri línu. Dæmi:
+Opnun slaufusviga sem afmarka kóðablokkir skal rita í sömu línu og `if`-setningar, lykkjusetningar, skilgreiningar falla, klasa, struct o.s.frv. Slaufusviganum skal loka á nýrri línu. Dæmi:
 
 ```cpp
 struct MyStruct {
@@ -59,6 +88,8 @@ int main(int argc, const char * argv[]) {
     for (int i = 0; i < a; i++) {
         std::cout << i << '\n';
     }
+
+    return 0;
 }
 ```
 
@@ -98,5 +129,11 @@ int main(int argc, const char * argv[]) {
     } else {
         std::cout << "a is not equal to 5\n";
     }
+
+    return 0;
 }
 ```
+
+### Skrár
+
+Brjóta skal upp kóða. Stærri og flóknari klasa og fasta sem eiga alltaf við skal geyma í header-skrám (`.h`) og útfærslur í `.cpp` kóðaskrám. Alltaf skal skrifa `#include` setningar fyrir þær header skrár sem þarf hverju sinni í öðrum header skrám.
