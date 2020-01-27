@@ -2,6 +2,10 @@
 
 Breytur skulu nefndar lýsandi nöfnum á ensku og skal notast við `camelCase` þar sem öll orð nema það fyrsta er látið byrja á hástaf. Nöfn á föstum (`const` eða `#define`) skulu vera alfarið í hástöfum og með undirstriki (`_`) milli orða.
 
+## Skynjarar
+
+Nöfn á skynjurum og tækjum sem tengd eru við VEX-heilann skulu rituð í `PascalCase` þar sem öll orð byrja á hástaf.
+
 ## Föll
 
 Föll lúta sömu nafnareglum og breytur. Hvert fall skal aðeins gera einn hlut og gera hann vel. Tilgangur falla á að koma fram í nafninu og þau eiga ekki að hafa neinar óvæntar hliðarverkanir.
