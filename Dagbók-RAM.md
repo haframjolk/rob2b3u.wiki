@@ -9,3 +9,7 @@
 ## 27. janúar 2020
 
 Í dag bjuggum við til dagbækur fyrir okkur öll. Ég hélt áfram með [forritunarreglurnar](Forritunarreglur).
+
+## 29. janúar 2020
+
+Í dag lagaði ég til í [leikreglunum](Leikreglur) sem Victor hafði hingað til unnið í. Ég lagaði málfar, stafsetningu, Markdown syntax, stíl, myndaheiti og fleira.
