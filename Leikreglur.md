@@ -2,33 +2,33 @@
 
 ## Um keppnina
 
-VEX Robotics keppnin er spiluð á 12*12 feta ferningslöguðum velli eins og á myndinni her að neðan. Það eru tvö bandalög: blátt og rautt og það eru tvö lið fyrir hvert bandalag. Fyrst er keppt í 15 sekúndna sjálfkeyrði umferð og svo er keppt í 01:45 mínútna umferð þar sem að liðin stýra vélmönnunum sjálf.
+VEX Robotics-keppnin er spiluð á 12*12 feta ferningslöguðum velli eins og á myndinni her að neðan. Það eru tvö bandalög: blátt og rautt og það eru tvö lið fyrir hvert bandalag. Fyrst er keppt í 15 sekúndna sjálfkeyrðri umferð. Að henni lokinni er keppt í 01:45 mínútna umferð þar sem liðsmenn stýra vélmennunum.
 
 Markmið leiksins er einfaldlega að fá fleiri stig en andstæðingurinn með því að setja kubbana í turna og í mörk.
 
-![Völlurinn sem er keppt á](img/field.jpg)
+![Völlurinn sem keppt er á](img/field.jpg)
 
 ## Stig
 
-Leikir eru spilaðir á velli sem settur er upp nákvæmlega eins og á myndinni. Bæði fylkin (bláa og rauða) reyna að fá sem flest stig til þess að vinn. Gildin á stigunum velta á því hversu margir kubbar af þeim lit eru í turnunum sem eru út um völlinn.
-Þannig að ef þú skorar með fjólubláum kubb í markið þitt og það eru tveir fjólubláir kubbar í turnum. Þá gildir kubburinn sem þú skoraðir 2 stig.
+Leikir eru spilaðir á velli sem settur er upp nákvæmlega eins og á myndinni. Tvö bandalög (blátt og rautt) eiga að reyna að fá sem flest stig til að vinna. Virði stiga fer eftir því hversu margir kubbar eru af hverjum lit í turnunum á vellinum.
+Ef lið kemur fjólubláum kubb í sitt mark og tveir fjólubláir kubbar eru í turnum veitir sá kubbur liðinu tvö stig.
 
-Það eru veitt auka stig fyrir að vinna sjálfkeyrðu umferðina.
+Aukastig eru veitt fyrir að vinna sjálfkeyrðu umferðina.
 
 ![Völlurinn sem er keppt á, séð ofan frá](img/top-field.png)
 
 ## Það sem er á vellinum
 
-Hver VEX Robotics keppni inniheldur eftirfarandi hluti:
+Hver VEX Robotics-keppni inniheldur eftirfarandi hluti:
 
 * 66 kubba
-* 22 appelsínugula kubba, meðalannars 2 kubba sem eru notaðir sem gefins fyrir rauða liðið
-* 22 grænir kubbar, meðalannars 2 kubbar sem eru notaðir sem gefins fyrir bláa liðið
-* 22 fjólubláir kubbar, meðalannars 2 sem eru gefnir sem bonus fyrir að vinna skjálfkeyrðu umferðina
-* 4 Mörk, 2 fyrir hvert bandalag, sem eru notuð til að skoða mörk
-* 7 turnar, mismunandi á hæð, notaðir til að setja kubba í
-* 2 bandalags turnar, 1 á hvert bandalag, sem má aðeins vera notaður af því bandalagi
-* 5 almennir turnar
+  * 22 appelsínugula kubba, þar af 2 kubbar gefins fyrir rauða liðið
+  * 22 grænir kubbar, þar af 2 kubbar gefins fyrir bláa liðið
+  * 22 fjólubláir kubbar, þar af 2 kubbar sem eru gefnir í bónus fyrir að vinna skjálfkeyrðu umferðina
+* 4 mörk, tvö fyrir hvort bandalag
+* 7 misháa turna, notaðir undir kubba
+* 2 bandalagsturna, einn fyrir hvort bandalag. Aðeins bandalagið sem á turninn má nota hann.
+* 5 almenna turna
 
 ![Turnarnir](img/towers.png)
 
@@ -36,58 +36,100 @@ Hver VEX Robotics keppni inniheldur eftirfarandi hluti:
 
 ## Hugtök og útskýringar
 
-**Bandalag** - lið sett saman af tveim liðum sem að spila saman í leiknum.
+### Bandalag
 
-**Bandalags Svæði** - Svæðið þar sem meðlimir hvers bandalags eiga að vera á meðan keppnini stendur.
+Tvö lið sem spila saman í leiknum.
 
-**Bónus stig fyrir Sjálfkeyrðu umferðina** - Auka stig sem að eru veitt því bandalagi sem að endar með flest stig í enda sjálfkeyrðu umferðina. Auka stigin eru 6 talsins og eru bætt við lokastigin í enda leiksins og 2 *Match Loads* sem mega vera bætt við hvenær sem er á meðan fjarstýrðu umferðinni stendur.
+### Bandalagssvæði
 
-**Miðju lína** - Tvær hvítar línur sem ná yfir allan völlin í miðju sem að vélmennin mega ekki keyra yfir í sjálfkeyrðu umferðinni.
+Svæðið þar sem meðlimir hvers bandalags eiga að vera á meðan keppnini stendur.
 
-**Sjálfkeyrða umferðin** - 15s umferð þar sem vélmennin keyra samkvæmt skynjurum og kóða sem að nemendur búa til fyrir keppnina.
+### Bónusstig fyrir sjálfkeyrðu umferðina
 
-**Veggurinn** - 50.8mm víður, 25.4mm hár, veggur sem að nær í kringum mörkin og allt sem því tengist.
+Aukastig sem eru veitt því bandalagi sem lýkur sjálfkeyrðu umferðinni með flest stig. Aukastigin eru 6 talsins og er þeim bætt við lokastigin í enda leiksins. Auk þeirra mega tvö *Match Loads* bætast við hvenær sem er á meðan á fjarstýrðu umferðinni stendur.
+
+### Miðlína
+
+Tvær hvítar línur sem ná yfir allan völlinn um hann miðjan. Vélmennin mega ekki keyra yfir þessar línur í sjálfkeyrðu umferðinni.
+
+### Sjálfkeyrða umferðin
+
+15 sekúndna löng umferð þar sem vélmennin keyra sjálf með hjálp skynjara og kóða nemenda.
+
+### Veggurinn
+
+50,8 mm breiður, 25,4 mm hár veggur sem nær í kring um mörkin og allt sem þeim tengist.
 
 ![Veggurinn](img/wall.png)
 
-**Kubbur** - plast-kubbur sem er tómur að innan, með víddina 139.7mm, kubburinn getur verið settur í turna eða í mörk.
+### Kubbur
+
+Plastteningur sem er holur að innan. Kubbar eru 139,7 mm breiðir og er hægt að setja þá í turna eða mörk.
 
 ![Kubbur](img/cube.png)
 
-**Refsing** - Refsing sem veitt er liði sem að hefur brotið á einhverri reglu leiksins. Lið sem að hlýtur refsingu má ekki nota vélmennið sitt restina af leiknum og meðlimir liðsins þurfa að setja fjarstýringarnar sýnar á gólfið.
+### Refsing
 
-**Bann við að spila** - Refsins sem er veitt liði eftir leikinn fyrir að brjóta reglu. Lið sem fær bann fær 0 stig í öllum flokkum. Þegar lið fær bann í *Elimination match* er allt bandalagið bannað og fær sjálfkrafa tap fyrir leikinn. Ef að dómaranum finnst það þá má hann banna lið í allri keppninni ef að liðið hefur brotið nógu margar reglur að honum finnist það viðeigandi.
+Refsing er veitt liðum brotið hafa einhverja reglu leiksins. Lið sem hlýtur refsingu má ekki nota vélmennið sitt það sem eftir lifir keppni og verða liðsmenn að leggja fjarstýringar sýnar á gólfið.
 
-**Meðlimir liðs** - Það eru 3 meðlimir í hverju liði sem mega vera í bandalagssvæðinu fyrir hvert lið. Bara meðlimir liðs mega stýra vélmönnunum á meðan leiknum stendur og/eða höndla vélmennin ef þarf (G9). Fullorðnir mega ekki vera meðlimir í liði (G6).
+### Leikbann
 
-**Fjarstýrða umferðin** - 01:45 mínútna umferð þar sem meðlimir hvers liðs stýra sýnum vélmennum og reyna að fá sem flest stig.
+Refsing sem er veitt liðum að leik loknum hafi það brotið reglur leiksins. Lið sem fær leikbann fær 0 stig í öllum flokkum. Þegar lið fær bann í *elimination match* er allt bandalagið sett í leikbann og tapar sjálfkrafa leiknum. Ef dómari metur svo að lið hafi brotið nógu margar reglur má hann banna lið frá keppni alfarið.
 
-**Flæking** - Staða á vélmenni. Vélmenni er *flækt* ef það er að grípa í eða er fast við annað vélmenni. Sjá reglugerð (G16)
+### Liðsmenn
 
-**Vallarhlutir** - Frauðplast völlurinn, veggurinn, hvíta línan, turnarnir, veggir og allar aðrar byggingar og hlutir sem eru partur af leikinum.
+Það eru 3 meðlimir úr hverju liði sem mega vera á bandalagssvæðinu. Aðeins liðsmenn mega stýra vélmennunum eða eiga við þau á meðan á leiknum stendur (regla G9). Fullorðnir mega ekki vera liðsmenn (regla G6).
 
-**Mark** - Eitt af fjórum stöðum inni á vellinum þar sem vélmenni geta skorað kubba. Veggurinn eða utan veggsins er ekki talið með sem mark.
+### Fjarstýrða umferðin
+
+Umferð sem tekur 1 mínútu og 45 sekúndur. Meðlimir hvers liðs stýra sínum vélmennum og reyna að fá sem flest stig.
+
+### Flækja
+
+Staða á vélmenni. Vélmenni er *flækt* ef það grípur í eða festist við annað vélmenni. Sjá reglu (G16).
+
+### Vallarhlutir
+
+Frauðplastvöllurinn, veggurinn, hvíta línan, turnarnir, veggirnir og allar aðrar byggingar og hlutir sem eru hlutar af leikinum.
+
+### Mark
+
+Eitt af fjórum stöðum inni á vellinum þar sem vélmenni geta sett kubba niður og fengið stig fyrir. Veggir markanna eða utan þeirra eru ekki talin með sem mörk.
 
 ![Mörk](img/goals.png)
 
-**Keppni** - Keppnin er samansetur af sjálfkeyrðri umferð og fjarstýrðri umferð eftir það og er samtals 02:00 minútur.
+### Keppni
 
-**Match Load** - Einn af tveim fjólubláum kubbum sem geta verið bættir við keppnina hvenær sem er á meðan fjarstýrða umferðin er í gangi.
+Keppnin er samanstendur af sjálfkeyrðu umferðinni og fjarstýrðri umferð að henni lokinni. Keppnin er samtals 2 mínútur.
 
-**Hafa áhrif á keppnina** - Brot á reglu sem að dómarinn hefur dæmt. Brot á reglu er það að hafa áhrif á það einhvernveginn hvaða lið er að vinna í keppninni. Mörg brot á reglum keppninnar getur varið dæmt sem að hafa áhrif á keppnina.
+### Match Load
 
-**Löglega skoraður kubbur** - Staða á kubbi. Kubbur er talin rétt skoraður í turn ef að einhver partur af honum er að brjóta jörðina sem er skilgreind af "Tower's placing line"
+Annar tveggja fjólublárra kubba sem geta bæst við keppnina hvenær sem er á meðan á fjarstýrðu umferðinni stendur.
 
-Aðeins einn kubbur getur verið staðsettur í turni, ef tveir kubbar hafa á einhvern löglegan hátt komist í einn turn verða báðir kubbarnir taldir ólöglegir.
+### Að hafa áhrif á keppnina
+
+Reglubrot sem dómari hefur dæmt. Það telst brot á reglum að hafa á einhvern hátt áhrif á hvaða lið er að vinna keppnina. Endurtekin brot á reglum keppninnar geta verið dæmd sem áhrifarík á keppnina.
+
+### Löglega skoraður kubbur
+
+Staða á kubbi. Kubbur er talin rétt skoraður í turni ef einhver hluti hans snertir flötinn sem skilgreindur er af *Placing Line* turnsins.
+
+Aðeins einn kubbur getur staðið í hverjum turni. Ef tveir kubbar hafa á einhvern löglegan hátt komist inn í einn turn verða báðir kubbarnir taldir ólöglegir.
 
 ![Kubbar í turnum](img/cubes-in-towers.png)
 
-**Placing line** - Lárétta hringlótta línan sem er liggur á körfunni ofan á turni.
+### Placing Line
+
+Lárétt disklaga lína sem skilgreind er af neðri brún mynstraða flatarins á gefnum turni. Þessi flötur er staðsettur u.þ.b. 50,8 ± 6,3 mm frá efri brún turnsins.
 
 ![Placing line](img/placing-line.png)
 
-**Preload** - Kubbur, einn á hvern robot, sem verður að vera settur á völlinn svo að það uppfillir kröfurnar í (SG1)
+### Preload
 
-*Rauða bandalagið byrjar með appelsínugula preload en bláa bandalgið byrjar með græna.*
+Kubbur, einn fyrir hvert vélmenni, sem þarf að staðsetja á vellinum til að uppfylla kröfurnar í reglu (SG1).
 
-**Varið svæði** - 
+Rauða bandalagið byrjar með appelsínugul preload en bláa bandalagið byrjar með græn.
+
+### Varið svæði
+
+Lorem ipsum dolor sit amet
