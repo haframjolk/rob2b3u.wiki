@@ -2,7 +2,7 @@
 
 ## Um keppnina
 
-VEX Robotics keppnin er spiluð á 12x12 feta ferningslöguðum velli eins og á myndinni her að neðan. Það eru tvö bandalög: blátt og rautt og það eru tvö lið fyrir hvert bandalag. Fyrst er keppt í 15 sekúndna sjálfkeyrði umferð og svo er keppt í 01:45 mínútna umferð þar sem að liðin stýra vélmönnunum sjálf.
+VEX Robotics keppnin er spiluð á 12*12 feta ferningslöguðum velli eins og á myndinni her að neðan. Það eru tvö bandalög: blátt og rautt og það eru tvö lið fyrir hvert bandalag. Fyrst er keppt í 15 sekúndna sjálfkeyrði umferð og svo er keppt í 01:45 mínútna umferð þar sem að liðin stýra vélmönnunum sjálf.
 
 Markmið leiksins er einfaldlega að fá fleiri stig en andstæðingurinn með því að setja kubbana í turna og í mörk.
 
@@ -10,38 +10,31 @@ Markmið leiksins er einfaldlega að fá fleiri stig en andstæðingurinn með �
 
 ## Stig
 
-Leikir eru spilaðir á velli eins og er sett upp nákvæmlega á myndinni. Bæði fylkin (bláa og rauða) reyna að fá sem flest stig til þess að vinn. Gildin á stigunum velta á því hversu margir kubbar af þeim lit eru í turnunum sem eru út um völlinn.
+Leikir eru spilaðir á velli sem settur er upp nákvæmlega eins og á myndinni. Bæði fylkin (bláa og rauða) reyna að fá sem flest stig til þess að vinn. Gildin á stigunum velta á því hversu margir kubbar af þeim lit eru í turnunum sem eru út um völlinn.
 Þannig að ef þú skorar með fjólubláum kubb í markið þitt og það eru tveir fjólubláir kubbar í turnum. Þá gildir kubburinn sem þú skoraðir 2 stig.
 
 Það eru veitt auka stig fyrir að vinna sjálfkeyrðu umferðina.
 
-![Völlurinn sem er keppt á að ofan](img/topField.png)
+![Völlurinn sem er keppt á, séð ofan frá](img/top-field.png)
 
-## Það sem er á vellinum... nákvæmlega
+## Það sem er á vellinum
 
 Hver VEX Robotics keppni inniheldur eftirfarandi hluti:
 
-• 66 kubba
+* 66 kubba
+* 22 appelsínugula kubba, meðalannars 2 kubba sem eru notaðir sem gefins fyrir rauða liðið
+* 22 grænir kubbar, meðalannars 2 kubbar sem eru notaðir sem gefins fyrir bláa liðið
+* 22 fjólubláir kubbar, meðalannars 2 sem eru gefnir sem bonus fyrir að vinna skjálfkeyrðu umferðina
+* 4 Mörk, 2 fyrir hvert bandalag, sem eru notuð til að skoða mörk
+* 7 turnar, mismunandi á hæð, notaðir til að setja kubba í
+* 2 bandalags turnar, 1 á hvert bandalag, sem má aðeins vera notaður af því bandalagi
+* 5 almennir turnar
 
-• 22 appelsínugula kubba, meðalannars 2 kubba sem eru notaðir sem gefins fyrir rauða liðið
+![Turnarnir](img/towers.png)
 
-• 22 grænir kubbar, meðalannars 2 kubbar sem eru notaðir sem gefins fyrir bláa liðið
+![Skiptingar á svæðum vallarins eftir liðum](img/alliances.png)
 
-• 22 fjólubláir kubbar, meðalannars 2 sem eru gefnir sem bonus fyrir að vinna skjálfkeyrðu umferðina
-
-• 4 Mörk, 2 fyrir hvert bandalag, sem eru notuð til að skoða mörk
-
-• 7 turnar, mismunandi á hæð, notaðir til að setja kubba í
-
-• 2 bandalags turnar, 1 á hvert bandalag, sem má aðeins vera notaður af því bandalagi
-
-• 5 almennir turnar
-
-![Turnarnir](img/bing.png)
-
-![Skiptingar á svæðum vallarins eftir liðum](img/bong.png)
-
-## Leikhugtök útskýrð
+## Hugtök og útskýringar
 
 **Bandalag** - lið sett saman af tveim liðum sem að spila saman í leiknum.
 
@@ -74,3 +67,27 @@ Hver VEX Robotics keppni inniheldur eftirfarandi hluti:
 **Vallarhlutir** - Frauðplast völlurinn, veggurinn, hvíta línan, turnarnir, veggir og allar aðrar byggingar og hlutir sem eru partur af leikinum.
 
 **Mark** - Eitt af fjórum stöðum inni á vellinum þar sem vélmenni geta skorað kubba. Veggurinn eða utan veggsins er ekki talið með sem mark.
+
+![Mörk](img/goals.png)
+
+**Keppni** - Keppnin er samansetur af sjálfkeyrðri umferð og fjarstýrðri umferð eftir það og er samtals 02:00 minútur.
+
+**Match Load** - Einn af tveim fjólubláum kubbum sem geta verið bættir við keppnina hvenær sem er á meðan fjarstýrða umferðin er í gangi.
+
+**Hafa áhrif á keppnina** - Brot á reglu sem að dómarinn hefur dæmt. Brot á reglu er það að hafa áhrif á það einhvernveginn hvaða lið er að vinna í keppninni. Mörg brot á reglum keppninnar getur varið dæmt sem að hafa áhrif á keppnina.
+
+**Löglega skoraður kubbur** - Staða á kubbi. Kubbur er talin rétt skoraður í turn ef að einhver partur af honum er að brjóta jörðina sem er skilgreind af "Tower's placing line"
+
+Aðeins einn kubbur getur verið staðsettur í turni, ef tveir kubbar hafa á einhvern löglegan hátt komist í einn turn verða báðir kubbarnir taldir ólöglegir.
+
+![Kubbar í turnum](img/cubes-in-towers.png)
+
+**Placing line** - Lárétta hringlótta línan sem er liggur á körfunni ofan á turni.
+
+![Placing line](img/placing-line.png)
+
+**Preload** - Kubbur, einn á hvern robot, sem verður að vera settur á völlinn svo að það uppfillir kröfurnar í (SG1)
+
+*Rauða bandalagið byrjar með appelsínugula preload en bláa bandalgið byrjar með græna.*
+
+**Varið svæði** - 
