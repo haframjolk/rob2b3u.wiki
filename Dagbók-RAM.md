@@ -21,3 +21,7 @@
 ## 5. febrúar 2020
 
 Í dag var komin járnsög og við Victor byrjuðum að setja saman vélmennið okkar. Við unnum saman að því. Victor sagaði en ég aðstoðai við það og við sáum bæði um að skrúfa.
+
+## 10. febrúar 2020
+
+Í dag héldum við Victor áfram að setja vélmennið okkar saman. Við þurftum að saga fleiri búta í dag þar sem ekkert var í réttri lengd frekar en fyrri daginn. Í lok tímans, áður en ég skrifaði þessa færslu, skrifaði ég dagbókarfærslur fyrir síðustu tvo tíma því við höfðum gleymt að gera það.
