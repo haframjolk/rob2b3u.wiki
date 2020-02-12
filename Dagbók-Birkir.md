@@ -9,3 +9,6 @@
 
 ## 29. Jan
 Í dag kláraði ég að gera lýsinguna á vélbúnaði.
+
+## 3. Feb
+Í dag fengum við róbota kit-ið sem við reyndum að setja saman en samkvæmt leiðbeiningum áttum við að saga fullt af hlutum í sundur sem við gátum ekki gert af því við vorum ekki með járnsög.
