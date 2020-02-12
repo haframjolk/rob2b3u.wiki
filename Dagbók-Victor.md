@@ -6,3 +6,6 @@
 
 ## 27. Jan
 Ég hélt áfram að þýða reglurnar hjá VEX Robotics keppninni.
+
+## 10. Feb
+Ég hélt áfram að smíða vélmennið með Reyn og við söguðum nokkra búta fyrir vélmennið
