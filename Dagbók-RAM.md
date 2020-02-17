@@ -25,3 +25,7 @@
 ## 10. febrúar 2020
 
 Í dag héldum við Victor áfram að setja vélmennið okkar saman. Við þurftum að saga fleiri búta í dag þar sem ekkert var í réttri lengd frekar en fyrri daginn. Í lok tímans, áður en ég skrifaði þessa færslu, skrifaði ég dagbókarfærslur fyrir síðustu tvo tíma því við höfðum gleymt að gera það.
+
+## 12. febrúar 2020
+
+Í dag héldum við Victor og Birkir áfram að setja saman vélmennið. Við þurftum að saga mjög marga búta í sundur þar sem nær ekkert var í réttri stærð. Ég hafði ekki tíma til að skrifa þessa færslu eftir tímann svo ég skrifaði hana í byrjun næsta tíma.
