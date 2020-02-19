@@ -33,3 +33,7 @@
 ## 17. febrúar 2020
 
 Í dag héldum við Victor og Birkir áfram að setja saman vélmennið okkar. Enn þarf að saga mjög margt. Okkur tókst að komast yfir ca. 3 bls. í leiðbeiningunum í dag sem verður að teljast nokkuð vel af sér vikið miðað við fyrri árangur og hversu mikil vinna fer í að saga búta niður í réttar lengdir.
+
+## 19. febrúar 2020
+
+Í dag héldum við Victor og Birkir áfram að setja saman vélmennið okkar. Nú var komið skrúfstykki svo það gekk mun betur að saga þá búta sem þarf að saga en áður þegar við vorum að nota gamlar og óáreiðanlegar þvingur.
