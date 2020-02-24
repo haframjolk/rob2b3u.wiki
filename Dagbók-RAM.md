@@ -37,3 +37,7 @@
 ## 19. febrúar 2020
 
 Í dag héldum við Victor og Birkir áfram að setja saman vélmennið okkar. Nú var komið skrúfstykki svo það gekk mun betur að saga þá búta sem þarf að saga en áður þegar við vorum að nota gamlar og óáreiðanlegar þvingur.
+
+## 24. febrúar 2020
+
+Í dag héldum við Victor og Birkir áfram að setja saman vélmennið okkar. Nú finnst okkur við vera komin svolítið á skrið en við eigum þó enn mjög langt eftir.
