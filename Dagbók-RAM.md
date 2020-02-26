@@ -41,3 +41,7 @@
 ## 24. febrúar 2020
 
 Í dag héldum við Victor og Birkir áfram að setja saman vélmennið okkar. Nú finnst okkur við vera komin svolítið á skrið en við eigum þó enn mjög langt eftir.
+
+## 26. febrúar 2020
+
+Í dag héldum við Victor og Birkir áfram að setja saman vélmennið okkar. Þetta er farið að ganga töluvert hraðar en í byrjun.
