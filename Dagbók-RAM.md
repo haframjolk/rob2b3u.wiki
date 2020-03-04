@@ -45,3 +45,7 @@
 ## 26. febrúar 2020
 
 Í dag héldum við Victor og Birkir áfram að setja saman vélmennið okkar. Þetta er farið að ganga töluvert hraðar en í byrjun.
+
+## 4. mars 2020
+
+Í dag héldum við Victor og Birkir áfram að setja saman vélmennið okkar. Við lentum í smá örðugleikum með að festa suma hluti sem við leystum alveg úr en við komumst ekki eins langt áfram og við hefðum annars getað.
