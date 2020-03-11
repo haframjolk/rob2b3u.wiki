@@ -53,3 +53,7 @@
 ## 9. mars 2020
 
 Í dag héldum við Victor og Birkir áfram að setja saman vélmennið okkar. Það gekk nokkuð vel í þetta sinn þar sem við þurftum mjög lítið að saga og höfðum því meiri tíma til samsetningar.
+
+## 11. mars 2020
+
+Í dag héldum við Victor og Birkir áfram að setja vélmennið okkar saman. Það er enn svolítið eftir en vélmennið er þó farið að taka á sig einhverja mynd.
