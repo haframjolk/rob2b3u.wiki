@@ -30,3 +30,9 @@
 
 ## 4. Mars
 Í dag héldum við áfram að setja vélmennið saman
+
+## 9. Mars
+Í dag héldum við áfram að setja vélmennið saman
+
+## 11. Mars
+Í dag héldum við áfram að setja vélmennið saman
