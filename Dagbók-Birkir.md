@@ -36,3 +36,9 @@
 
 ## 11. Mars
 Í dag héldum við áfram að setja vélmennið saman
+
+# 18. Mars
+Í dag unnum við í skýrlsu.
+
+# 23. Mars
+Í dag héldum við áfram að vinna í skýrslu.
