@@ -61,3 +61,7 @@
 ## 18. mars 2020
 
 Í dag var fyrsti tíminn í samkomubanninu og því gátum við ekki haldið áfram að setja vélmennið saman. Við unnum þess í stað í skýrslu verkefnisins og ég bjó til Jekyll-vef til að hýsa hana.
+
+## 23. mars 2020
+
+Í dag skrifaði ég lýsingu á keppninni og hjálpaði til við vinnu Victors varðandi leikreglur.
