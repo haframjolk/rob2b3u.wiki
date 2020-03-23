@@ -12,3 +12,12 @@
 
 ## 10. feb - 26. feb
 Smíða vélmennið og saga
+
+## 26. feb - 16. mar
+Smíða vélmennið og saga
+
+## 18. mar
+Nám fært yfir á microsoft teams, eigum að byrja að vinna í skýrslu núna
+
+## 23. mar
+hélt áfram að þýða reglurnar fyrir VEX Robotics keppnina

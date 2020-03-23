@@ -70,7 +70,7 @@ Plastteningur sem er holur að innan. Kubbar eru 139,7 mm breiðir og er hægt a
 
 ### Refsing
 
-Refsing er veitt liðum brotið hafa einhverja reglu leiksins. Lið sem hlýtur refsingu má ekki nota vélmennið sitt það sem eftir lifir keppni og verða liðsmenn að leggja fjarstýringar sýnar á gólfið.
+Refsing er veitt liðum sem brotið hafa einhverja reglu leiksins. Lið sem hlýtur refsingu má ekki nota vélmennið sitt það sem eftir lifir keppni og verða liðsmenn að leggja fjarstýringar sýnar á gólfið.
 
 ### Leikbann
 
@@ -132,4 +132,24 @@ Rauða bandalagið byrjar með appelsínugul preload en bláa bandalagið byrjar
 
 ### Varið svæði
 
-Lorem ipsum dolor sit amet
+Það svæði af vellinum sem að samanstendur af *ytri varna svæðinu* og *innri varna svæðinu*, þar sem að samspil með vélmenni andstæðinga er takmarkað. Sjá (SG3) fyrir meiri upplýsingar.
+
+* Ytra varnar svæðið - Þrí-víddar svæði sem að nær yfir ytri brún *ytra varnar svæðisins*, og innri brún *límbandslínu innra varnarsvæðisins.*
+
+* Innra varnar svæðið - Þrí-víddar svæði sem að lengist upp frá frauðflísunum og er bundið veggjunum sem að umkringja völlinn og hvítu límbandslínu innra varnarsvæðisins sem er nálægast marki hvers bandalags.
+
+![Protected Zone](img/floor.png)
+
+### Vélmenni
+
+Hvað sem að hefur staðist skoðun og er sett oná völlunn af liðsmönnum í byrjun leiks.
+
+### Skorða stig
+
+Staða á kubbi. Kubbur er talinn skoraður í einhverju marki í enda leiks ef að hann er ekki í snertingu við vélmennið frá liðinu sem hefur sama lit og markið sem kubburinn var skoraður í, og hann stenst kröfurnar um að vera annaðhvort *Grunn kubbur* eða *Staflaður kubbur*
+
+* Grunn kubbur - Staða kubbs. Kubbur er talin vera grunn kubbur ef að hann stenst eftirfarandi kröfur:
+  1. Er í snertingu við gráu frauðflísuna inni í mark-svæðinu.
+  2. Stendur beinn á frauðflísinni.
+
+*Það sem að er mienað með punkti 2. er að kubburinn á að vera "flatur á yfirborðinu", en ekki "skakkur" við vegginn eða annan kubb. Ef að kubburinn situr oná litlum hlutum eins og rennilás en situr samt ennþá "flatur", er kubburinn enn talinn sem grunn kubbur. Það sama gildir ef að kubburinn er í snertingu við einhvern vegg eða annan kubb, ef að hann situr flatur á yfirborðinu, er hann enn gildur*
