@@ -70,7 +70,7 @@ Plastteningur sem er holur að innan. Kubbar eru 139,7 mm breiðir og er hægt a
 
 ### Refsing
 
-Refsing er veitt liðum brotið hafa einhverja reglu leiksins. Lið sem hlýtur refsingu má ekki nota vélmennið sitt það sem eftir lifir keppni og verða liðsmenn að leggja fjarstýringar sýnar á gólfið.
+Refsing er veitt liðum sem brotið hafa einhverja reglu leiksins. Lið sem hlýtur refsingu má ekki nota vélmennið sitt það sem eftir lifir keppni og verða liðsmenn að leggja fjarstýringar sýnar á gólfið.
 
 ### Leikbann
 
