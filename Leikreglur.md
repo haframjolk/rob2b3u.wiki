@@ -200,4 +200,4 @@ Nærmynd af bandalagsturni.
 
 ### Króað af
 
-Vélmenni er álitið *króað af* ef vélmenni andstæðings hefur fest vélmenni innan lítils, afmarkaðs svæðis á vellinum, u.þ.b. á stærð við eina frauðflís eða minna, og hefur ekki skilið eftir neina undankomuleið. Vélmenni geta verið króuð af á beinan hátt (t.d. með því að festast í horni vallarins) eða á óbeinan hátt (t.d. með því að komið sé í veg fyrir að vélmenni komist úr horni vallarins).
+Vélmenni er talið *króað af* ef vélmenni andstæðings hefur fest vélmenni innan lítils, afmarkaðs svæðis á vellinum, u.þ.b. á stærð við eina frauðflís eða minna, og hefur ekki skilið eftir neina undankomuleið. Vélmenni geta verið króuð af á beinan hátt (t.d. með því að festast í horni vallarins) eða á óbeinan hátt (t.d. með því að komið sé í veg fyrir að vélmenni komist úr horni vallarins).
