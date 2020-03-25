@@ -130,26 +130,25 @@ Kubbur, einn fyrir hvert vélmenni, sem þarf að staðsetja á vellinum til að
 
 Rauða bandalagið byrjar með appelsínugul preload en bláa bandalagið byrjar með græn.
 
-### Varið svæði
+### Varnarsvæði
 
-Það svæði af vellinum sem að samanstendur af *ytri varna svæðinu* og *innri varna svæðinu*, þar sem að samspil með vélmenni andstæðinga er takmarkað. Sjá (SG3) fyrir meiri upplýsingar.
+Svæði á vellinum, samanstendur af *ytra varnarsvæðinu* og *innra varnarsvæðinu*. Á svæðinu er samspil vélmenna andstæðinga takmarkað. Sjá (SG3) fyrir frekari upplýsingar.
 
-* Ytra varnar svæðið - Þrí-víddar svæði sem að nær yfir ytri brún *ytra varnar svæðisins*, og innri brún *límbandslínu innra varnarsvæðisins.*
-
-* Innra varnar svæðið - Þrí-víddar svæði sem að lengist upp frá frauðflísunum og er bundið veggjunum sem að umkringja völlinn og hvítu límbandslínu innra varnarsvæðisins sem er nálægast marki hvers bandalags.
+* Ytra varnarsvæðið - Þrívítt rúmmál svæðis sem nær upp frá frauðflísunum, bundið af útlínum vallarins, ytri brún límbandslínu *ytra varnarsvæðisins* og innri brún límbandslínu *innra varnarsvæðisins*.
+* Innra varnarsvæðið - Þrívítt rúmmál svæðið sem nær upp frá frauðflísunum, bundið af útlínum vallarins og innri brún þeirrar hvítu límbandslínu sem er næst markasvæði hvers bandalags.
 
 ![Protected Zone](img/floor.png)
 
 ### Vélmenni
 
-Hvað sem að hefur staðist skoðun og er sett oná völlunn af liðsmönnum í byrjun leiks.
+Hvað sem er sem hefur staðist skoðun og lið leggur á völlinn áður en keppni hefst.
 
-### Skorða stig
+### Skoraður
 
-Staða á kubbi. Kubbur er talinn skoraður í einhverju marki í enda leiks ef að hann er ekki í snertingu við vélmennið frá liðinu sem hefur sama lit og markið sem kubburinn var skoraður í, og hann stenst kröfurnar um að vera annaðhvort *Grunn kubbur* eða *Staflaður kubbur*
+Staða á kubbi. Kubbur telst skoraður í marki í lok leiks sé hann ekki í snertingu við vélmenni frá sama bandalagi og á markið, og stenst þær kröfur að vera annað hvort *grunnkubbur* eða *staflaður kubbur*.
 
-* Grunn kubbur - Staða kubbs. Kubbur er talin vera grunn kubbur ef að hann stenst eftirfarandi kröfur:
-  1. Er í snertingu við gráu frauðflísuna inni í mark-svæðinu.
-  2. Stendur beinn á frauðflísinni.
+* Grunnkubbur - Staða kubbs. Kubbur er álitinn grunnkubbur ef að hann stenst eftirfarandi kröfur í lok leiks:
+  1. Snertir gráu frauðflísina innan markasvæðis.
+  2. Stendur beinn eða alveg upp við gráu frauðflísina.
 
-*Það sem að er mienað með punkti 2. er að kubburinn á að vera "flatur á yfirborðinu", en ekki "skakkur" við vegginn eða annan kubb. Ef að kubburinn situr oná litlum hlutum eins og rennilás en situr samt ennþá "flatur", er kubburinn enn talinn sem grunn kubbur. Það sama gildir ef að kubburinn er í snertingu við einhvern vegg eða annan kubb, ef að hann situr flatur á yfirborðinu, er hann enn gildur*
+Punktur 2 merkir í raun og veru að kubburinn eigi að standa flatt á gólfinu, en ekki á ská upp við vegg eða annan kubb. Sitji kubburinn ofan á litlum hlut, t.d. dragbandi (e. ziptie), en er samt sem áður „flatur,“ telst hann enn grunnkubbur. Það sama gildir um snertingu við veggi eða útlínur vallarins, svo lengi sem kubburinn situr beinn á gólfinu.
