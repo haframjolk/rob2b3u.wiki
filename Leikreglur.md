@@ -177,5 +177,9 @@ Einstaklingur telst nemandi ef viðkomandi uppfyllir eftirfarnandi kröfur:
 1. Er að vinna sér inn eða hefur unnið sér inn framhaldsskólaeiningar eða jafngildi þeirra innan við 6 mánuðum fyrir VEX Robotics World Championship-heimskeppnina.
 2. Fæddist eftir 1. maí 2000 (þ.e. einhver sem verður 19 ára eða yngri í VEX Worlds 2020-keppninni). Undantekningu má gera vegna fötlunar sem hefur frestað námi um a.m.k. eitt ár.
 
-* **Gagnfræðanemi** - nemandi fæddur eftir 1. maí 2004 (sem verður 15 ára eða yngri í VEX Worlds 2020-keppninni). Gagnfræðanemar mega „leika upp“ og keppa sem framhaldsskólanemar.
+* **Gagnfræðaskólanemi** - nemandi fæddur eftir 1. maí 2004 (sem verður 15 ára eða yngri í VEX Worlds 2020-keppninni). Gagnfræðaskólanemar mega „leika upp“ og keppa sem framhaldsskólanemar.
 * **Framhaldsskólanemi** - gildur nemandi sem er ekki miðskólanemi.
+
+### Lið
+
+Lið samanstendur af einum eða fleiri nemendum. Lið er skilgreint sem gagnfræðaskólalið ef allir meðlimir þess eru gagnfræðanemar. Lið er skilgreint sem framhaldsskólalið ef einhverjir meðlimir þess eru framhaldsskólanemar, eða ef það samanstendur af gagnfræðaskólanemum sem lýsa því yfir að þeir keppi sem framhaldsskólanemar, með því að skrá liðið sitt sem framhaldsskólalið. Þegar lið hefur lýst því yfir og byrjað hafið leik sem framhaldsskólalið getur liðið ekki endurskilgreint sig sem gagnfræðaskólalið á meðan á tímabilinu stendur. Lið mega t.d. tengjast skólum, ungmennafélögum, eða hópi nemenda sem búa í nágrenni hver við annan.
