@@ -158,16 +158,13 @@ Punktur 2 merkir í raun og veru að kubburinn eigi að standa flatt á gólfinu
   2. Snertir ekki efra yfirborð útlínuveggja vallarins.
   3. Snertir ekki efra yfirborð neinna kubba sem ekki eru *skoraðir*.
 
-![Dæmi um markasvæði með bæði skoruðum og óskoruðum kubbum - vélmenni af sama bandalagi snertir](img/fig13.jpg)
-
+![Dæmi um markasvæði með bæði skoruðum og óskoruðum kubbum - vélmenni af sama bandalagi snertir](img/fig13.jpg)  
 Þessi kubbur er ekki skoraður vegna þess að vélmenni með sama bandalagslit og markasvæðið snertir hann.
 
-![Dæmi um markasvæði með bæði skoruðum og óskoruðum kubbum - snerta efra yfirborð óskoraðra kubba](img/fig14.jpg)
-
+![Dæmi um markasvæði með bæði skoruðum og óskoruðum kubbum - snerta efra yfirborð óskoraðra kubba](img/fig14.jpg)  
 Þessir kubbar eru óskoraðir vegna þess að þeir snerta efra yfirborð kubba sem sjálfir eru ekki skoraðir.
 
-![Dæmi um markasvæði með bæði skoruðum og óskoruðum kubbum - snerta efra yfirborð óskoraðra kubba](img/fig15.jpg)
-
+![Dæmi um markasvæði með bæði skoruðum og óskoruðum kubbum - snerta efra yfirborð óskoraðra kubba](img/fig15.jpg)  
 Þessir kubbar eru óskoraðir vegna þess að þeir snerta efra yfirborð kubba sem sjálfir eru ekki skoraðir.
 
 ### Nemandi
@@ -188,8 +185,7 @@ Lið samanstendur af einum eða fleiri nemendum. Lið er skilgreint sem gagnfræ
 
 Sá hliður kubbs sem er fjærst (og nokkurn veginn samsíða) gráu frauðflísunum. Innri dældirnar á þeirri hlið kubbsins eru taldar sem hluti af efra yfirborði kubbsins. Sniðskornar brúnirnar teljast ekki sem hluti af efra yfirborðinu.
 
-![Nærmynd af kubbi sem sýnir efra yfirborðið](img/fig16-cube.jpg)
-
+![Nærmynd af kubbi sem sýnir efra yfirborðið](img/fig16-cube.jpg)  
 Nærmynd af kubbi sem sýnir efra yfirborðið.
 
 ### Turn
@@ -199,8 +195,7 @@ Eitt af 7 sívalningslaga mannvirkjum sem hægt er að nota til að staðsetja k
 * Hlutlaus turn - einn af 5 turnum með svartan grunn. Vélmenni úr báðum bandalögum geta notað þessa turna.
 * Bandalagsturn - einn af 2 turnum með litaðan grunn; einn rauður og einn blár. Sjá reglu (SG3) fyrir takmarkanir á notkun.
 
-![Nærmynd af bandalagsturni](img/fig17-alliance-tower.jpg)
-
+![Nærmynd af bandalagsturni](img/fig17-alliance-tower.jpg)  
 Nærmynd af bandalagsturni.
 
 ### Króað af
