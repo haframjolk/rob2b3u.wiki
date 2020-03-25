@@ -183,3 +183,11 @@ Einstaklingur telst nemandi ef viðkomandi uppfyllir eftirfarnandi kröfur:
 ### Lið
 
 Lið samanstendur af einum eða fleiri nemendum. Lið er skilgreint sem gagnfræðaskólalið ef allir meðlimir þess eru gagnfræðanemar. Lið er skilgreint sem framhaldsskólalið ef einhverjir meðlimir þess eru framhaldsskólanemar, eða ef það samanstendur af gagnfræðaskólanemum sem lýsa því yfir að þeir keppi sem framhaldsskólanemar, með því að skrá liðið sitt sem framhaldsskólalið. Þegar lið hefur lýst því yfir og byrjað hafið leik sem framhaldsskólalið getur liðið ekki endurskilgreint sig sem gagnfræðaskólalið á meðan á tímabilinu stendur. Lið mega t.d. tengjast skólum, ungmennafélögum, eða hópi nemenda sem búa í nágrenni hver við annan.
+
+### Efra yfirborð
+
+Sá hliður kubbs sem er fjærst (og nokkurn veginn samsíða) gráu frauðflísunum. Innri dældirnar á þeirri hlið kubbsins eru taldar sem hluti af efra yfirborði kubbsins. Sniðskornar brúnirnar teljast ekki sem hluti af efra yfirborðinu.
+
+![Nærmynd af kubbi sem sýnir efra yfirborðið](img/fig16-cube.jpg)
+
+Nærmynd af kubbi sem sýnir efra yfirborðið.
