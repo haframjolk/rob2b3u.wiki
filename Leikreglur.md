@@ -191,3 +191,14 @@ Sá hliður kubbs sem er fjærst (og nokkurn veginn samsíða) gráu frauðflís
 ![Nærmynd af kubbi sem sýnir efra yfirborðið](img/fig16-cube.jpg)
 
 Nærmynd af kubbi sem sýnir efra yfirborðið.
+
+### Turn
+
+Eitt af 7 sívalningslaga mannvirkjum sem hægt er að nota til að staðsetja kubba. Turnar eru í þremur mismunandi hæðum; 470,8 mm, 626,5 mm og 963,0 mm (mælt frá gólfi vallarins að efsta punkti turnsins).
+
+* Hlutlaus turn - einn af 5 turnum með svartan grunn. Vélmenni úr báðum bandalögum geta notað þessa turna.
+* Bandalagsturn - einn af 2 turnum með litaðan grunn; einn rauður og einn blár. Sjá reglu (SG3) fyrir takmarkanir á notkun.
+
+![Nærmynd af bandalagsturni](img/fig17-alliance-tower.jpg)
+
+Nærmynd af bandalagsturni.
