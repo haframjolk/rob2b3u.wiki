@@ -147,8 +147,21 @@ Hvað sem er sem hefur staðist skoðun og lið leggur á völlinn áður en kep
 
 Staða á kubbi. Kubbur telst skoraður í marki í lok leiks sé hann ekki í snertingu við vélmenni frá sama bandalagi og á markið, og stenst þær kröfur að vera annað hvort *grunnkubbur* eða *staflaður kubbur*.
 
-* Grunnkubbur - Staða kubbs. Kubbur er álitinn grunnkubbur ef að hann stenst eftirfarandi kröfur í lok leiks:
+* **Grunnkubbur** - staða kubbs. Kubbur er álitinn grunnkubbur ef að hann stenst eftirfarandi kröfur í lok leiks:
   1. Snertir gráu frauðflísina innan markasvæðis.
   2. Stendur beinn eða alveg upp við gráu frauðflísina.
 
 Punktur 2 merkir í raun og veru að kubburinn eigi að standa flatt á gólfinu, en ekki á ská upp við vegg eða annan kubb. Sitji kubburinn ofan á litlum hlut, t.d. dragbandi (e. ziptie), en er samt sem áður „flatur,“ telst hann enn grunnkubbur. Það sama gildir um snertingu við veggi eða útlínur vallarins, svo lengi sem kubburinn situr beinn á gólfinu.
+
+* **Staflaður kubbur** - staða kubbs. Kubbur er álitinn staflaður ef hann stenst eftirfarandi kröfur í lok leiks:
+  1. Snertir efra yfirborð *grunnkubbs* eða *staflaðs kubbs*.
+  2. Snertir ekki efra yfirborð útlínuveggja vallarins.
+  3. Snertir ekki efra yfirborð neinna kubba sem ekki eru *skoraðir*.
+
+![Dæmi um markasvæði með bæði skoruðum og óskoruðum kubbum - vélmenni af sama bandalagi snertir](img/fig13.jpg)
+
+Þessi kubbur er ekki skoraður vegna þess að vélmenni með sama bandalagslit og markasvæðið snertir hann.
+
+![Dæmi um markasvæði með bæði skoruðum og óskoruðum kubbum - snerta efra yfirborð óskoraðra kubba](img/fig14.jpg)
+
+Þessir kubbar eru óskoraðir vegna þess að þeir snerta efra yfirborð kubba sem sjálfir eru ekki skoraðir.
