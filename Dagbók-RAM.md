@@ -65,3 +65,7 @@
 ## 23. mars 2020
 
 Í dag skrifaði ég lýsingu á keppninni og hjálpaði til við vinnu Victors varðandi leikreglur.
+
+## 25. mars 2020
+
+Í dag lagaði ég það sem Victor skrifaði um leikreglur í síðasta tíma og vann síðan sjálft áfram að því að skrifa þær og náði að skrifa alveg ágætlega mikið að mínu mati.
