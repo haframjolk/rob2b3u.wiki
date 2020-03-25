@@ -165,3 +165,7 @@ Punktur 2 merkir í raun og veru að kubburinn eigi að standa flatt á gólfinu
 ![Dæmi um markasvæði með bæði skoruðum og óskoruðum kubbum - snerta efra yfirborð óskoraðra kubba](img/fig14.jpg)
 
 Þessir kubbar eru óskoraðir vegna þess að þeir snerta efra yfirborð kubba sem sjálfir eru ekki skoraðir.
+
+![Dæmi um markasvæði með bæði skoruðum og óskoruðum kubbum - snerta efra yfirborð óskoraðra kubba](img/fig15.jpg)
+
+Þessir kubbar eru óskoraðir vegna þess að þeir snerta efra yfirborð kubba sem sjálfir eru ekki skoraðir.
