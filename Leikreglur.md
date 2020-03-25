@@ -169,3 +169,13 @@ Punktur 2 merkir í raun og veru að kubburinn eigi að standa flatt á gólfinu
 ![Dæmi um markasvæði með bæði skoruðum og óskoruðum kubbum - snerta efra yfirborð óskoraðra kubba](img/fig15.jpg)
 
 Þessir kubbar eru óskoraðir vegna þess að þeir snerta efra yfirborð kubba sem sjálfir eru ekki skoraðir.
+
+### Nemandi
+
+Einstaklingur telst nemandi ef viðkomandi uppfyllir eftirfarnandi kröfur:
+
+1. Er að vinna sér inn eða hefur unnið sér inn framhaldsskólaeiningar eða jafngildi þeirra innan við 6 mánuðum fyrir VEX Robotics World Championship-heimskeppnina.
+2. Fæddist eftir 1. maí 2000 (þ.e. einhver sem verður 19 ára eða yngri í VEX Worlds 2020-keppninni). Undantekningu má gera vegna fötlunar sem hefur frestað námi um a.m.k. eitt ár.
+
+* **Gagnfræðanemi** - nemandi fæddur eftir 1. maí 2004 (sem verður 15 ára eða yngri í VEX Worlds 2020-keppninni). Gagnfræðanemar mega „leika upp“ og keppa sem framhaldsskólanemar.
+* **Framhaldsskólanemi** - gildur nemandi sem er ekki miðskólanemi.
