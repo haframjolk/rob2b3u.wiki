@@ -69,3 +69,7 @@
 ## 25. mars 2020
 
 Í dag lagaði ég það sem Victor skrifaði um leikreglur í síðasta tíma og vann síðan sjálft áfram að því að skrifa þær og náði að skrifa alveg ágætlega mikið að mínu mati.
+
+## 30. mars 2020
+
+Í dag vann ég áfram í leikreglunum og náði að skrifa það sem nemur fjórum blaðsíðum í upprunalegu leiðbeiningunum, sem ég tel nokkuð gott.
