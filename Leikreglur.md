@@ -291,3 +291,11 @@ Athugið: Samkvæmt (T2) mega meðlimir keyrsluliðs einir liðsmanna vera innan
 Athugið einnig: Á meðan á keppni stendur mega aðeins liðsmenn keyrsluliðs og/eða hugbúnaður sem keyrir á stýribúnaði vélmennisins stýra vélmennum, í samræmi við reglur (R16) og (G9).
 
 Brot eða neitun keppenda á að fara eftir þessari reglu gæti talist brot á (G1).
+
+### (G8)
+
+**Fjarstýringar verða að vera tengdar við turna vallarins.** Fyrir byrjun hverrar keppni þurfa liðsmenn keyrsluliðs að tengja VEXnet Joystick stýripinnann eða V5 Controller fjarstýringuna við CAT5 snúru VEXnet Field Controller, í keppnistengi (Competition Port) fjarstýringarinnar. Snúran þarf að vera tengd allan tímann á meðan á keppninni stendur og ekki má taka hana úr sambandi fyrr en merki hefur verið gefið um að keyrsluliðin megi sækja vélmennin sín.
+
+Athugið: Tilgangurinn með þessari reglu er að tryggja að vélmennin fylgi skipunum sem keppnishugbúnaðurinn sendir. Að aftengja snúruna tímabundið til að auðvelda bilanagreiningu á meðan á keppni stendur, með viðburðarfélaga (Event Partner) eða öðru tæknistarfsfólki sem er á staðnum og til aðstoðar, myndi ekki teljast brot.
+
+Minniháttar brot á þessari reglu sem ekki hafa áhrif á keppnina leiða til viðvörunar. Ef brotið *hefur áhrif á keppnina* fær liðið *leikbann*. Lið sem hljóta ítrekaðar viðvaranir geta einnig hlotið *leikbann* ef yfirdómari ákveður það.
