@@ -264,3 +264,9 @@ Brot á þessari reglu gætu talist brot á (G1) og/eða siðareglum REC Foundat
 ### (G4)
 
 **Vélmenni hefja _keppni_ með upphafsrúmmál.** Í byrjun hverrar *keppni* þarf vélmenni að vera smærra að rúmmáli en 457,2 mm að lengd, breidd og hæð (95,57 l/dm^3). Að nota vallarhluti, svo sem útveggi vallar, til að halda upphafsstærð er aðeins leyfilegt ef vélmennið stæðist enn kröfur (R4) og stæðist skoðun án vallarhlutarins. Vélmenni sem fara út fyrir þessa takmörkun eru fjarlægð af vellinum fyrir keppni og er sú ákvörðun á valdi *yfirdómara*.
+
+### (G5)
+
+**Haldið vélmennum saman.** Ekki má losa hluta vélmennisins viljandi á meðan á keppni stendur, eða skilja gangverk eftir á vellinum.
+
+Minniháttar brot á þessari reglu sem ekki hafa áhrif á keppnina munu hafa í för með sér viðvörun. Brot sem *hafa áhrif á keppnina* munu leiða til *leikbanns*. Yfirdómari má veita liði sem hlotið hefur margar viðvaranir *leikbann*. Endurtekin, vísvitandi brot geta leitt til *leikbanns* sem varir allan keppnisviðburðinn.
