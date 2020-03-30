@@ -304,16 +304,14 @@ Minniháttar brot á þessari reglu sem ekki hafa áhrif á keppnina leiða til 
 
 **Haldið höndunum fyrir utan völlinn.** Liðsmenn keyrsluliðs mega aðeins snerta stjórntæki sín og vélmenni á ákveðnum tímum á meðan á keppni stendur, samkvæmt (G9). Liðsmönnum keyrsluliðs er bannað að snerta viljandi kubba, vallarhluti eða vélmenni á meðan á keppni stendur, fyrir utan þá snertingu sem leyfð er í (G9).
 
-<ol style="list-style-type: lower-latin">
-  <li>Á meðan á <i>fjarstýrðu umferðinni</i> stendur mega liðsmenn keyrsluliðs aðeins snerta eigið vélmenni ef vélmennið hefur ekkert hreyfst alla keppnina. Leyft er að snerta vélmennið undir þessum kringumstæðum í eftirfarandi tilgangi:
-    <ol style="list-style-type: decimal">
-      <li>Til að kveikja eða slökkva á vélmenninu</li>
-      <li>Til að tengja rafhlöðu og/eða Power Expander.</li>
-      <li>Til að tengja senditæki (VEXnet Key eða V5 Robot Radio)</li>
-      <lI>Til að snerta skjáinn á V5 Robot Brain, t.d. til að setja forrit í gang</li>
-    </ol>
-  </li>
-  <li>Meðlimir keyrsluliðs mega ekki fara inn fyrir útveggi vallarins nokkurn tímann á meðan á keppni stendur, nema í þeim tilgangi sem tilgreindur er í reglu (G9).</li>
+a) Á meðan á *fjarstýrðu umferðinni* stendur mega liðsmenn keyrsluliðs aðeins snerta eigið vélmenni ef vélmennið hefur ekkert hreyfst alla keppnina. Leyft er að snerta vélmennið undir þessum kringumstæðum í eftirfarandi tilgangi:
+
+  1. Til að kveikja eða slökkva á vélmenninu
+  2. Til að tengja rafhlöðu og/eða Power Expander.
+  3. Til að tengja senditæki (VEXnet Key eða V5 Robot Radio)
+  4. Til að snerta skjáinn á V5 Robot Brain, t.d. til að setja forrit í gang
+
+b) Meðlimir keyrsluliðs mega ekki fara inn fyrir útveggi vallarins nokkurn tímann á meðan á keppni stendur, nema í þeim tilgangi sem tilgreindur er í reglu (G9).</li>
 </ol>
 
 Athugið: Athugasemdir eða spurningar tengdar upphafsstaðsetningu kubba skal virða við yfirdómara áður en keppni hefst. Liðsmenn eiga aldrei sjálfir að færa kubba eða vallarhluti.
