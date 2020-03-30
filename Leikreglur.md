@@ -299,3 +299,23 @@ Brot eða neitun keppenda á að fara eftir þessari reglu gæti talist brot á 
 Athugið: Tilgangurinn með þessari reglu er að tryggja að vélmennin fylgi skipunum sem keppnishugbúnaðurinn sendir. Að aftengja snúruna tímabundið til að auðvelda bilanagreiningu á meðan á keppni stendur, með viðburðarfélaga (Event Partner) eða öðru tæknistarfsfólki sem er á staðnum og til aðstoðar, myndi ekki teljast brot.
 
 Minniháttar brot á þessari reglu sem ekki hafa áhrif á keppnina leiða til viðvörunar. Ef brotið *hefur áhrif á keppnina* fær liðið *leikbann*. Lið sem hljóta ítrekaðar viðvaranir geta einnig hlotið *leikbann* ef yfirdómari ákveður það.
+
+### (G9)
+
+**Haldið höndunum fyrir utan völlinn.** Liðsmenn keyrsluliðs mega aðeins snerta stjórntæki sín og vélmenni á ákveðnum tímum á meðan á keppni stendur, samkvæmt (G9). Liðsmönnum keyrsluliðs er bannað að snerta viljandi kubba, vallarhluti eða vélmenni á meðan á keppni stendur, fyrir utan þá snertingu sem leyfð er í (G9).
+
+<ol style="list-style-type: lower-latin">
+  <li>Á meðan á <i>fjarstýrðu umferðinni</i> stendur mega liðsmenn keyrsluliðs aðeins snerta eigið vélmenni ef vélmennið hefur ekkert hreyfst alla keppnina. Leyft er að snerta vélmennið undir þessum kringumstæðum í eftirfarandi tilgangi:
+    <ol>
+      <li>Til að kveikja eða slökkva á vélmenninu</li>
+      <li>Til að tengja rafhlöðu og/eða Power Expander.</li>
+      <li>Til að tengja senditæki (VEXnet Key eða V5 Robot Radio)</li>
+      <lI>Til að snerta skjáinn á V5 Robot Brain, t.d. til að setja forrit í gang</li>
+    </ol>
+  </li>
+  <li>Meðlimir keyrsluliðs mega ekki fara inn fyrir útveggi vallarins nokkurn tímann á meðan á keppni stendur, nema í þeim tilgangi sem tilgreindur er í reglu (G9).</li>
+</ol>
+
+Athugið: Athugasemdir eða spurningar tengdar upphafsstaðsetningu kubba skal virða við yfirdómara áður en keppni hefst. Liðsmenn eiga aldrei sjálfir að færa kubba eða vallarhluti.
+
+Minniháttar brot á þessari reglu sem ekki hafa áhrif á keppnina leiða til viðvörunar. Ef brotið *hefur áhrif á keppnina* fær liðið *leikbann*. Lið sem hljóta ítrekaðar viðvaranir geta einnig hlotið *leikbann* ef yfirdómari ákveður það.
