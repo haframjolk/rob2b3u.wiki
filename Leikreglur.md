@@ -256,3 +256,11 @@ Vélmennakeppnir geta oft skapað aðstæður þar sem álag og stress er mikið
 > Á meðan á *keppni* stendur er í lagi að fullorðinn hvetji nemendur sína áfram sem áhorfandi, á jákvæðan og glaðlegan hátt. Hins vegar er ekki í lagi að fullorðinn kalli úr sal leiðbeiningar um hvað skuli gera, skref fyrir skref.
 
 Brot á þessari reglu gætu talist brot á (G1) og/eða siðareglum REC Foundation.
+
+### (G3)
+
+**Notið almenna skynsemi.** Þegar lesið er yfir reglurnar í þessu skjali skal hafa í huga að almenn skynsemi á alltaf við í VEX Robotics-keppnum.
+
+### (G4)
+
+**Vélmenni hefja _keppni_ með upphafsrúmmál.** Í byrjun hverrar *keppni* þarf vélmenni að vera smærra að rúmmáli en 457,2 mm að lengd, breidd og hæð (95,57 l/dm^3). Að nota vallarhluti, svo sem útveggi vallar, til að halda upphafsstærð er aðeins leyfilegt ef vélmennið stæðist enn kröfur (R4) og stæðist skoðun án vallarhlutarins. Vélmenni sem fara út fyrir þessa takmörkun eru fjarlægð af vellinum fyrir keppni og er sú ákvörðun á valdi *yfirdómara*.
