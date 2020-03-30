@@ -201,3 +201,23 @@ Nærmynd af bandalagsturni.
 ### Króað af
 
 Vélmenni er talið *króað af* ef vélmenni andstæðings hefur fest vélmenni innan lítils, afmarkaðs svæðis á vellinum, u.þ.b. á stærð við eina frauðflís eða minna, og hefur ekki skilið eftir neina undankomuleið. Vélmenni geta verið króuð af á beinan hátt (t.d. með því að festast í horni vallarins) eða á óbeinan hátt (t.d. með því að komið sé í veg fyrir að vélmenni komist úr horni vallarins).
+
+## Stigagjöf
+
+Bandalög fá stig fyrir hvern kubb sem er skoraður innan þeirra markasvæðis við lok keppni. Fjöldi stiga sem hver kubbur gefur ræðst af fjölda kubba af sama lit sem eru löglega skoraðir.
+
+| Fjöldi löglega skoraðra kubba í turni af sama lit | Fjöldi stiga per kubb af þeim lit |
+| :-----------------------------------------------: | :-------------------------------: |
+|                         0                         |                 1                 |
+|                         1                         |                 2                 |
+|                         2                         |                 3                 |
+|                         3                         |                 4                 |
+|                         4                         |                 5                 |
+|                         5                         |                 6                 |
+|                         6                         |                 7                 |
+|                         7                         |                 8                 |
+
+Til dæmis:
+
+![Dæmi um stigagjöf](img/scoring-system.jpg)
+Í þessum leik voru þrír fjólubláir kubbar löglega skoraðir í turnum. Hver fjólublár kubbur gefur því fjögur stig ef hann er skoraður. Tveir appelsínugulir kubbar voru löglega skoraðir svo hver og einn þeirra gefur þrjú stig. Engir grænir kubbar voru löglega skoraðir þannig að hver grænn kubbur gefur eitt stig.
