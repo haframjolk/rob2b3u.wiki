@@ -221,3 +221,14 @@ Til dæmis:
 
 ![Dæmi um stigagjöf](img/scoring-system.jpg)
 Í þessum leik voru þrír fjólubláir kubbar löglega skoraðir í turnum. Hver fjólublár kubbur gefur því fjögur stig ef hann er skoraður. Tveir appelsínugulir kubbar voru löglega skoraðir svo hver og einn þeirra gefur þrjú stig. Engir grænir kubbar voru löglega skoraðir þannig að hver grænn kubbur gefur eitt stig.
+
+## Öryggisreglur
+
+### (S1)
+
+Ef stýring vélmennis eða aðgerðir liðs eru á einhverjum tímapunkti dæmdar óöruggar, eða hafa valdið tjóni á vallarhlutum eða kubbum, má veita liðinu *refsingu* og/eða *leikbann* eftir mati dómara. Skoða þarf vélmennið aftur áður en það má fara aftur út á völlinn.
+
+### (S2)
+
+Ef vélmenni er að öllu leyti fyrir utan völlinn hlýtur það *refsingu* sem gildir út *keppni*.
+Athugið: Tilgangurinn með þessari reglu er ekki að refsa vélmennum fyrir að hafa eiginleika sem fara óvart út fyrir mörk vallarins undir venjulegum kringumstæðum.
