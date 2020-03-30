@@ -231,6 +231,7 @@ Ef stýring vélmennis eða aðgerðir liðs eru á einhverjum tímapunkti dæmd
 ### (S2)
 
 Ef vélmenni er að öllu leyti fyrir utan völlinn hlýtur það *refsingu* sem gildir út *keppni*.
+
 Athugið: Tilgangurinn með þessari reglu er ekki að refsa vélmennum fyrir að hafa eiginleika sem fara óvart út fyrir mörk vallarins undir venjulegum kringumstæðum.
 
 ## Almennar leikreglur
