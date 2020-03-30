@@ -270,3 +270,13 @@ Brot á þessari reglu gætu talist brot á (G1) og/eða siðareglum REC Foundat
 **Haldið vélmennum saman.** Ekki má losa hluta vélmennisins viljandi á meðan á keppni stendur, eða skilja gangverk eftir á vellinum.
 
 Minniháttar brot á þessari reglu sem ekki hafa áhrif á keppnina munu hafa í för með sér viðvörun. Brot sem *hafa áhrif á keppnina* munu leiða til *leikbanns*. Yfirdómari má veita liði sem hlotið hefur margar viðvaranir *leikbann*. Endurtekin, vísvitandi brot geta leitt til *leikbanns* sem varir allan keppnisviðburðinn.
+
+### (G6)
+
+**Keyrðu þitt eigið vélmenni.** Hvert lið skal hafa a.m.k. þrjá liðsmenn sem keyra vélmennið. Enginn meðlimur þessa liðs má gegna þessu hlutverki fyrir fleira en eitt lið á hverju keppnistímabili.
+
+Þegar lið uppfyllir skilyrði fyrir meistarakeppni (t.d. ríkjakeppni, landskeppni, heimskeppni, o.s.frv.) er gert ráð fyrir að þeir nemendur sem taka þátt í meistarakeppninni séu þeir sömu og voru í liðinu sem hlaut stöðuna. Bæta má við nemendum til að styðja liðið en þeir mega ekki vera með í keyrsluliðinu eða forrita fyrir liðið.
+
+Undantekningu má gera á þessu ef einn nemandi í keyrsluliði eða einn forritari liðsins kemst ekki á viðburðinn. Liðið má skipta einum meðlimi keyrsluliðs eða forritara út fyrir annan nemanda fyrir meistarakeppnina, jafnvel ef viðkomandi nemandi hefur keppt fyrir hönd annars liðs. Þessi nemandi verður þá hluti af nýja liðinu og má ekki flytja aftur í sitt gamla lið.
+
+Brot á þessari reglu verða yfirfarin af REC Foundation og geta leitt til *leikbanns* annars eða beggja liða út viðburðinn eða út keppnistímabilið. Allir bikarar og verðlaun sem viðkomandi lið hlaut á tímabilinu verða felld úr gildi.
