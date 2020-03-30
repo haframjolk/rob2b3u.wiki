@@ -306,7 +306,7 @@ Minniháttar brot á þessari reglu sem ekki hafa áhrif á keppnina leiða til 
 
 <ol style="list-style-type: lower-latin">
   <li>Á meðan á <i>fjarstýrðu umferðinni</i> stendur mega liðsmenn keyrsluliðs aðeins snerta eigið vélmenni ef vélmennið hefur ekkert hreyfst alla keppnina. Leyft er að snerta vélmennið undir þessum kringumstæðum í eftirfarandi tilgangi:
-    <ol>
+    <ol style="list-style-type: decimal">
       <li>Til að kveikja eða slökkva á vélmenninu</li>
       <li>Til að tengja rafhlöðu og/eða Power Expander.</li>
       <li>Til að tengja senditæki (VEXnet Key eða V5 Robot Radio)</li>
