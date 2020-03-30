@@ -280,3 +280,13 @@ Minniháttar brot á þessari reglu sem ekki hafa áhrif á keppnina munu hafa �
 Undantekningu má gera á þessu ef einn nemandi í keyrsluliði eða einn forritari liðsins kemst ekki á viðburðinn. Liðið má skipta einum meðlimi keyrsluliðs eða forritara út fyrir annan nemanda fyrir meistarakeppnina, jafnvel ef viðkomandi nemandi hefur keppt fyrir hönd annars liðs. Þessi nemandi verður þá hluti af nýja liðinu og má ekki flytja aftur í sitt gamla lið.
 
 Brot á þessari reglu verða yfirfarin af REC Foundation og geta leitt til *leikbanns* annars eða beggja liða út viðburðinn eða út keppnistímabilið. Allir bikarar og verðlaun sem viðkomandi lið hlaut á tímabilinu verða felld úr gildi.
+
+### (G7)
+
+**Aðeins keyrslulið, og aðeins á bandalagssvæðinu.** Á meðan á keppni stendur eiga allir meðlimir keyrsluliðs að halda sig innan síns *bandalagssvæðis*. Liðsmenn mega ekki nota neins konar samskiptatæki á meðan á keppni þeirra stendur. Tæki með slökkt á samskiptaeiginleikum (t.d. farsími á flugstillingu) eru leyfð.
+
+Athugið: Samkvæmt (T2) mega meðlimir keyrsluliðs einir liðsmanna vera innan bandalagssvæðisins á meðan á keppni stendur.
+
+Athugið einnig: Á meðan á keppni stendur mega aðeins liðsmenn keyrsluliðs og/eða hugbúnaður sem keyrir á stýribúnaði vélmennisins stýra vélmennum, í samræmi við reglur (R16) og (G9).
+
+Brot eða neitun keppenda á að fara eftir þessari reglu gæti talist brot á (G1).
