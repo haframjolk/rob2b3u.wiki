@@ -242,3 +242,17 @@ Athugið: Tilgangurinn með þessari reglu er ekki að refsa vélmennum fyrir a�
 Vélmennakeppnir geta oft skapað aðstæður þar sem álag og stress er mikið. Það eru góð tækifæri til að æfa sig og/eða afla sér reynslu við að höndla slíkar aðstæður á jákvæðan og uppbyggilegan hátt. Það er mikilvægt að allir sýni af sér þroska þegar unnið er úr erfiðu ástandi sem getur skapast bæði í VEX Robotics Competition-viðburðum sem og í lífinu almennt.
 
 Þessi regla stendur samhliða siðareglum REC Foundation. Brot á siðareglum getur talist brot á (G1) og getur leitt til *leikbanns* frá yfirstandandi keppni, komandi keppni, heilum viðburði, eða (í mjög alvarlegum tilfellum) heilu keppnistímabili. Siðareglurnar má finna á slóðinni <https://www.roboticseducation.org/competition-teams/vex-robotics-competition/>
+
+### (G2)
+
+**VRC eru nemendamiðaðir viðburðir.** *Fullorðnir* mega aðstoða *nemendur* í brýnum aðstæðum, en fullorðnir eiga aldrei að vinna í eða forrita vélmenni nema nemendur í viðkomandi liði séu til staðar og taki virkan þátt. Nemendur skulu vera undirbúnir undir að þurfa að sýna dómurum eða starfsfólki viðburða fram á skilning á samsetningu og forriti vélmennis síns.
+
+> Kennsla, leiðbeiningar og aðstoð frá fullorðnum er eðlilegur hluti af VEX-keppnum og er í raun hvatt til þess að slíkt sé til staðar. Enginn fæðist vélmennasérfræðingur! Hins vegar á að líta á hindranir sem tækifæri til kennslu, ekki sem verkefni sem fullorðnir eigi að leysa án virkrar þátttöku nemenda sinna.
+>
+> Ef eitthvað gangvirki dettur af er í lagi að fullorðinn hjálp nemanda að rannsaka hvers vegna það virkaði ekki sem skyldi svo hægt sé að bæta það. Hins vegar er í lagi að fullorðinn setji vélmennið aftur saman.
+>
+> Ef lið rekst á flókið forritunarhugtak er í lagi að fullorðinn fari í gegn um flæðirit með nemanda sem útskýrir virkni þess. Hins vegar er ekki í lagi að fullorðinn skrifi tilbúinn kóða sem nemandinn getur afritað og límt í sitt forrit.
+>
+> Á meðan á *keppni* stendur er í lagi að fullorðinn hvetji nemendur sína áfram sem áhorfandi, á jákvæðan og glaðlegan hátt. Hins vegar er ekki í lagi að fullorðinn kalli úr sal leiðbeiningar um hvað skuli gera, skref fyrir skref.
+
+Brot á þessari reglu gætu talist brot á (G1) og/eða siðareglum REC Foundation.
