@@ -249,7 +249,7 @@ Vélmennakeppnir geta oft skapað aðstæður þar sem álag og stress er mikið
 
 > Kennsla, leiðbeiningar og aðstoð frá fullorðnum er eðlilegur hluti af VEX-keppnum og er í raun hvatt til þess að slíkt sé til staðar. Enginn fæðist vélmennasérfræðingur! Hins vegar á að líta á hindranir sem tækifæri til kennslu, ekki sem verkefni sem fullorðnir eigi að leysa án virkrar þátttöku nemenda sinna.
 >
-> Ef eitthvað gangvirki dettur af er í lagi að fullorðinn hjálp nemanda að rannsaka hvers vegna það virkaði ekki sem skyldi svo hægt sé að bæta það. Hins vegar er í lagi að fullorðinn setji vélmennið aftur saman.
+> Ef eitthvað gangvirki dettur af vélmenni er í lagi að fullorðinn hjálp nemanda að rannsaka hvers vegna það virkaði ekki sem skyldi svo hægt sé að bæta það. Hins vegar er í lagi að fullorðinn setji vélmennið aftur saman.
 >
 > Ef lið rekst á flókið forritunarhugtak er í lagi að fullorðinn fari í gegn um flæðirit með nemanda sem útskýrir virkni þess. Hins vegar er ekki í lagi að fullorðinn skrifi tilbúinn kóða sem nemandinn getur afritað og límt í sitt forrit.
 >
