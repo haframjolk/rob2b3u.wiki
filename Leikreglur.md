@@ -232,3 +232,13 @@ Ef stýring vélmennis eða aðgerðir liðs eru á einhverjum tímapunkti dæmd
 
 Ef vélmenni er að öllu leyti fyrir utan völlinn hlýtur það *refsingu* sem gildir út *keppni*.
 Athugið: Tilgangurinn með þessari reglu er ekki að refsa vélmennum fyrir að hafa eiginleika sem fara óvart út fyrir mörk vallarins undir venjulegum kringumstæðum.
+
+## Almennar leikreglur
+
+### (G1)
+
+**Komið fram við aðra af virðingu.** Ætlast er til þess að öll lið hegði sér fagmannlega og kurteisislega meðan þau keppa í VEX Robotics Competition-viðburðum. Ef lið eða einhverjir meðlimir þess (*nemendur* eða *fullorðnir* sem tengjast liðinu) sýna vanvirðingu eða ókurteisi gagnvart starfsfólki viðburðar, sjálfboðaliða, eða samkeppenda, má veita liðinu *leikbann* í núverandi eða komandi keppni. Sýni lið af sér framferði sem brýtur í bága við reglu (G1) getur það haft áhrif á hæfi þess liðs til að fá verðlaun. Endurtekin eða stórtæk brot á reglu (G1) getur orðið til þess að liði sé veitt *leikbann* fyrir allan viðburðinn, eftir alvarleika ástandsins.
+
+Vélmennakeppnir geta oft skapað aðstæður þar sem álag og stress er mikið. Það eru góð tækifæri til að æfa sig og/eða afla sér reynslu við að höndla slíkar aðstæður á jákvæðan og uppbyggilegan hátt. Það er mikilvægt að allir sýni af sér þroska þegar unnið er úr erfiðu ástandi sem getur skapast bæði í VEX Robotics Competition-viðburðum sem og í lífinu almennt.
+
+Þessi regla stendur samhliða siðareglum REC Foundation. Brot á siðareglum getur talist brot á (G1) og getur leitt til *leikbanns* frá yfirstandandi keppni, komandi keppni, heilum viðburði, eða (í mjög alvarlegum tilfellum) heilu keppnistímabili. Siðareglurnar má finna á slóðinni <https://www.roboticseducation.org/competition-teams/vex-robotics-competition/>
