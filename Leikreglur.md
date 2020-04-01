@@ -311,8 +311,7 @@ a) Á meðan á *fjarstýrðu umferðinni* stendur mega liðsmenn keyrsluliðs a
   3. Til að tengja senditæki (VEXnet Key eða V5 Robot Radio)
   4. Til að snerta skjáinn á V5 Robot Brain, t.d. til að setja forrit í gang
 
-b) Meðlimir keyrsluliðs mega ekki fara inn fyrir útveggi vallarins nokkurn tímann á meðan á keppni stendur, nema í þeim tilgangi sem tilgreindur er í reglu (G9).</li>
-</ol>
+b) Meðlimir keyrsluliðs mega ekki fara inn fyrir útveggi vallarins nokkurn tímann á meðan á keppni stendur, nema í þeim tilgangi sem tilgreindur er í reglu (G9).
 
 Athugið: Athugasemdir eða spurningar tengdar upphafsstaðsetningu kubba skal virða við yfirdómara áður en keppni hefst. Liðsmenn eiga aldrei sjálfir að færa kubba eða vallarhluti.
 
