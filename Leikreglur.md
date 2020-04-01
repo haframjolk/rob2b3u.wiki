@@ -362,3 +362,9 @@ Minniháttar brot á þessari reglu sem ekki *hafa áhrif á keppni* munu leiða
 **Ekki má króa vélmenni af lengur en í 5 sekúndur.** Vélmenni má ekki króa vélmenni andstæðings af lengur en í 5 sekúndur á meðan á fjarstýrðu umferðinni stendur. Afkróun lýkur formlega þegar vélmennið sem króaði hitt af hefur fært sig frá og minnst 2 fet (61 cm, u.þ.b. ein frauðflís) eru milli þeirra. Eftir að afkróun lýkur má vélmennið ekki króa sama vélmenni af næstu 5 sekúndurnar. Ef lið króar sama vélmenni aftur af heldur niðurtalningin áfram þar sem frá var horfið, þegar vélmennið sem króaði hitt af færði sig burt.
 
 Minniháttar brot á þessari reglu sem ekki *hafa áhrif á keppni* munu leiða til viðvörunar. Brot sem *hafa áhrif á keppni* munu leiða til *leikbanns*. Lið sem fá ítrekaðar viðvaranir geta einnig hlotið *leikbann* ef yfirdómari ákveður það.
+
+### (G16)
+
+**Ekki festa vélmenni við völlinn.** Vélmenni mega ekki af ásetningi grípa um eða festa sig við neina *vallarhluti*. Leikáætlanir sem fela í sér að nýta sér margar hliðar vallarhluta til að reyna að hengja sig í eða festa sig við viðkomadi *vallarhlut* eru óleyfilegar. Tilgangurinn með þessari reglu er að koma í veg fyrir að lið skemmi óvart völlinn og/eða festi sig við hann.
+
+Minniháttar brot á þessari reglu sem ekki *hafa áhrif á keppni* munu leiða til viðvörunar. Brot sem *hafa áhrif á keppni* munu leiða til *leikbanns*. Lið sem fá ítrekaðar viðvaranir geta einnig hlotið *leikbann* ef yfirdómari ákveður það.
