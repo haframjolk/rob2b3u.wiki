@@ -394,3 +394,13 @@ Athugið: Útveggir vallarins eiga alltaf að hvíla ofan á útveggjargúmmíf�
 **Þessar leiðbeiningar verða uppfærðar minnst þrisvar.** Allar reglur í þessum leiðbeiningum eru birtar með fyrirvara um breytingar, og teljast ekki opinberlega gildar fyrr en 16. ágúst 2019. Einnig verða breytingar gerðar á [frumskjalinu](https://content.vexrobotics.com/docs/vrc-tower-takeover/GameManual-20190816.pdf) samkvæmt dagskrá 14. júní 2019 og 10. apríl 2020.
 
 a) Hönnunarnefnd VEX áskilur sér þann rétt að gera sérstakar breytingar á þessum leiðbeiningum í útgáfunni 10. apríl 2020 fyrir VEX Robotics Worlds Championship-heimskeppnina. Ein sérstök breyting sem von er á varðar stigafjölda í *bónusstigum fyrir sjálfkeyrðu umferðina*.
+
+### (G22)
+
+**„Spurt og svarað“-kerfið er framlenging af þessum leiðbeiningum.** Öll lið skulu fara eftir keppnisreglum VEX Robotics Competition eins og þær koma fram í þessum leiðbeiningum, og skulu fylgja tilgangi reglnanna sem þar kemur fram. Lið sem hafa skráð sig formlega hafa tækifæri til að spyrja um opinberar túlkanir á reglum í VEX Robotics Competition Question & Answer „spurt og svarað“-kerfinu. Öll svör sem berast í þessu kerfi skal líta á sem opinbera úrskurði hönnunarnefndar VEX, VEX Robotics Competition Game Design Committee (GDC). Þessi svör endurspegla rétta og opinbera túlkun keppnisregla VEX Robotics Competition.
+
+Eldri skilgreiningar, reglur og úrskurðir sem finna má í skjölum og „spurt og svarað“ kerfum fyrri tímabila eiga ekki við um yfirstandandi keppnistímabil. Ef nánari skýringa er þörf á einhverju skal spyrja þeirrar spurningar í núverandi „spurt og svarað“—kerfi.
+
+2019–2020 „spurt og svarað“-kerfið er EINA opinbera heimildin fyrir úrskurðum sem varða reglur, fyrir utan leiðbeiningarnar. Ef eitthvað stangast á milli leiðbeininganna og annarra fylgiskjala (t.d. dómaraþjálfunarmyndböndum, VRC Hub smáforritinu o.s.frv.) gildir nýjasta útgáfa leiðbeiningaskjalsins.
+
+VRC „spurt og svarað“-kerfið má finna undir slóðinni <https://www.robotevents.com/VRC/2019-2020/QA>.
