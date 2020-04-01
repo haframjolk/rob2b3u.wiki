@@ -372,3 +372,9 @@ Minniháttar brot á þessari reglu sem ekki *hafa áhrif á keppni* munu leiða
 ### (G17)
 
 **Sleppið hlutum eftir keppni.** Vélmenni þurfa að vera hönnuð svo að auðvelt sé að fjarlægja kubba úr hvers konar gangvirki án þess að vélmennið þurfi straum eftir keppni.
+
+### (G18)
+
+**Keppni er ekki lokið fyrr en henni lýkur.** Stig fyrir keppni eru reiknuð strax eftir keppni, þegar allir kubbar, vallarhlutir og vélmenni eru orðin kyrr.
+
+a) *Bónusstig fyrir sjálfkeyrðu umferðina* eru ákvörðuð strax eftir sjálfkeyrðu umferðina, þegar allir kubbar, vallarhlutir og vélmenni eru orðin kyrr.
