@@ -368,3 +368,7 @@ Minniháttar brot á þessari reglu sem ekki *hafa áhrif á keppni* munu leiða
 **Ekki festa vélmenni við völlinn.** Vélmenni mega ekki af ásetningi grípa um eða festa sig við neina *vallarhluti*. Leikáætlanir sem fela í sér að nýta sér margar hliðar vallarhluta til að reyna að hengja sig í eða festa sig við viðkomadi *vallarhlut* eru óleyfilegar. Tilgangurinn með þessari reglu er að koma í veg fyrir að lið skemmi óvart völlinn og/eða festi sig við hann.
 
 Minniháttar brot á þessari reglu sem ekki *hafa áhrif á keppni* munu leiða til viðvörunar. Brot sem *hafa áhrif á keppni* munu leiða til *leikbanns*. Lið sem fá ítrekaðar viðvaranir geta einnig hlotið *leikbann* ef yfirdómari ákveður það.
+
+### (G17)
+
+**Sleppið hlutum eftir keppni.** Vélmenni þurfa að vera hönnuð svo að auðvelt sé að fjarlægja kubba úr hvers konar gangvirki án þess að vélmennið þurfi straum eftir keppni.
