@@ -356,3 +356,9 @@ Athugið: Vélmenni sem hefur breitt úr sér lárétt til að reyna að loka ve
 **Ekki er hægt að neyða andstæðing til refsingar.** Leikáætlanir sem miða viljandi að því að láta óvini brjóta reglur eru óleyfilegar, og munu ekki leiða til refsingar á hendur andstæðs bandalags.
 
 Minniháttar brot á þessari reglu sem ekki *hafa áhrif á keppni* munu leiða til viðvörunar. Brot sem *hafa áhrif á keppni* munu leiða til *leikbanns*. Lið sem fá ítrekaðar viðvaranir geta einnig hlotið *leikbann* ef yfirdómari ákveður það.
+
+### (G15)
+
+**Ekki má króa vélmenni af lengur en í 5 sekúndur.** Vélmenni má ekki króa vélmenni andstæðings af lengur en í 5 sekúndur á meðan á fjarstýrðu umferðinni stendur. Afkróun lýkur formlega þegar vélmennið sem króaði hitt af hefur fært sig frá og minnst 2 fet (61 cm, u.þ.b. ein frauðflís) eru milli þeirra. Eftir að afkróun lýkur má vélmennið ekki króa sama vélmenni af næstu 5 sekúndurnar. Ef lið króar sama vélmenni aftur af heldur niðurtalningin áfram þar sem frá var horfið, þegar vélmennið sem króaði hitt af færði sig burt.
+
+Minniháttar brot á þessari reglu sem ekki *hafa áhrif á keppni* munu leiða til viðvörunar. Brot sem *hafa áhrif á keppni* munu leiða til *leikbanns*. Lið sem fá ítrekaðar viðvaranir geta einnig hlotið *leikbann* ef yfirdómari ákveður það.
