@@ -388,3 +388,9 @@ Athugið: Útveggir vallarins eiga alltaf að hvíla ofan á útveggjargúmmíf�
 ### (G20)
 
 **Endurtekningar eru leyfðar en sjaldgæfar.** Viðburðarfélagi (Event Partner) og yfirdómari mega boða til þess að keppni sé endurtekin, en þó aðeins ef mikil ástæða þykir til þess.
+
+### (G21)
+
+**Þessar leiðbeiningar verða uppfærðar minnst þrisvar.** Allar reglur í þessum leiðbeiningum eru birtar með fyrirvara um breytingar, og teljast ekki opinberlega gildar fyrr en 16. ágúst 2019. Einnig verða breytingar gerðar á [frumskjalinu](https://content.vexrobotics.com/docs/vrc-tower-takeover/GameManual-20190816.pdf) samkvæmt dagskrá 14. júní 2019 og 10. apríl 2020.
+
+a) Hönnunarnefnd VEX áskilur sér þann rétt að gera sérstakar breytingar á þessum leiðbeiningum í útgáfunni 10. apríl 2020 fyrir VEX Robotics Worlds Championship-heimskeppnina. Ein sérstök breyting sem von er á varðar stigafjölda í *bónusstigum fyrir sjálfkeyrðu umferðina*.
