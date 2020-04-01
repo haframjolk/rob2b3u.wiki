@@ -317,3 +317,13 @@ b) Meðlimir keyrsluliðs mega ekki fara inn fyrir útveggi vallarins nokkurn t�
 Athugið: Athugasemdir eða spurningar tengdar upphafsstaðsetningu kubba skal virða við yfirdómara áður en keppni hefst. Liðsmenn eiga aldrei sjálfir að færa kubba eða vallarhluti.
 
 Minniháttar brot á þessari reglu sem ekki hafa áhrif á keppnina leiða til viðvörunar. Ef brotið *hefur áhrif á keppnina* fær liðið *leikbann*. Lið sem hljóta ítrekaðar viðvaranir geta einnig hlotið *leikbann* ef yfirdómari ákveður það.
+
+### (G10)
+
+**Sjálfkeyrt þýðir „engar manneskjur.“** Á meðan á sjálfkeyrðu umferðinni stendur mega meðlimir keyrsluliðs ekki eiga neitt við vélmennið, hvorki beint né óbeint. Reglan gildir m.a. um (en er ekki takmörkuð við) eftirfarandi:
+
+* Að nota stjórntæki s.s. VEXnet Joystick-stýripinna eða V5 Controller-fjarstýringu.
+* Að aftengjast vellinum á einhvern hátt.
+* Að virkja skynjara (m.a. Vision Sensor) á einhvern hátt, jafnvel án snertingar.
+
+Brot á þessari reglu teljast brot á (G10) og geta leitt til þess að bandalag andstæðinganna fái sjálfkeyrða bónusinn. Lið sem hljóta margar viðvaranir geta hlotið *leikbann* ef yfirdómari ákveður það.
