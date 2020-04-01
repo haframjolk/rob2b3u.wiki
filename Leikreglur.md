@@ -350,3 +350,9 @@ Athugið: Vélmenni sem hefur breitt úr sér lárétt til að reyna að loka ve
 ### (G13)
 
 **Sóknarvélmenni njóta vafans.** Ef sú staða kemur upp að dómarar þurfi að skera úr um eyðileggjandi samverkan varnar- og sóknarvélmennis, eða samverkan sem leiðir til vafasams reglubrots, munu dómarar hallast að sóknarvélmenninu.
+
+### (G14)
+
+**Ekki er hægt að neyða andstæðing til refsingar.** Leikáætlanir sem miða viljandi að því að láta óvini brjóta reglur eru óleyfilegar, og munu ekki leiða til refsingar á hendur andstæðs bandalags.
+
+Minniháttar brot á þessari reglu sem ekki *hafa áhrif á keppni* munu leiða til viðvörunar. Brot sem *hafa áhrif á keppni* munu leiða til *leikbanns*. Lið sem fá ítrekaðar viðvaranir geta einnig hlotið *leikbann* ef yfirdómari ákveður það.
