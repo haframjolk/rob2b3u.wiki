@@ -333,3 +333,16 @@ Brot á þessari reglu teljast brot á (G10) og geta leitt til þess að bandala
 
 a) Lið bera ábyrgð á gjörðum þeirra vélmenna, þar á meðal á meðan á sjálfkeyrðu umferðinni stendur. Brot sem framin eru á meðan á sjálfkeyrðu umferðinni stendur sem *hafa áhrif á keppni* geta orðið til þess að lið hljóti *leikbann*, ef reglan kveður á um það.  
 b) Ef bæði bandalög brjóta í bága við einhverjar reglur á meðan á sjálfkeyrðu umferðinni stendur, sem hefði haft áhrif á niðurstöðu *bónusstiga fyrir sjálfkeyrðu umferðina* verður enginn *bónus* veittur.
+
+### (G12)
+
+**Ekki skemma önnur vélmenni. Verið þó undirbúin undir vörn.** Leikáætlanir sem ganga eingöngu út á að skemma, skaða, hrinda eða *flækja* vélmenni andstæðinga eru ekki í anda VEX Robotics Competitions og eru ekki leyfðar. Ef slík hegðun er dæmd af ásetningi og/eða svívirðileg má veita liðinu sem framdi brotið *leikbann* út þá keppni. Endurtekin brot geta valdið *leikbanni* út allan keppnisviðburðinn.
+
+a) VEX Robotics Competition Tower Takeover á að vera sóknarleikur. Lið sem stunda eingöngu vörn eða eyðileggingu fá ekki að njóta þeirrar verndar sem tekin er fram í (G13). Hins vegar fellur varnarleikur sem ekki felur í sér eyðileggjandi eða ólöglega leikáætlun undir anda þessarar reglu.  
+b) VEX Robotics Competition Tower Takeover er gagnvirkur leikur. Eðlilegt er að vélmenni velti um koll, flækist og/eða skaðist sem hluti af venjulegri leikstjórn og flokkast slík atvik ekki sem brot á reglu. Yfirdómari sker úr um hvort slík atvik séu tilviljanir eða gerð af ásetningi.  
+c) Lið öllum stundum ábyrgð á gjörðum síns vélmennis, m.a. í sjálfkeyrðu umferðinni. Þetta á jafnt við um lið sem keyra gáleysislega og/eða valda mögulega skaða og lið sem keyra um með lítið hjólahaf. Lið skulu hanna vélmennin sín svo ekki sé auðvelt að hrinda því eða skaða með minniháttar snertingu.  
+d) Leikhlutir sem vélmenni hefur teljast framlenging af viðkomandi vélmenni. Þar af leiðandi brýtur í bága við þessa reglu að *flækja* aðra (t.d. grípa í eða festa) með kubbum sem vélmenni andstæðings hefur.
+
+Athugið: Vélmenni sem hefur breitt úr sér lárétt til að reyna að loka vellinum, eða er löglega talið vera fyrir toppi turns í varnarskyni, má búast við miklu áreiti af hálfu vélmenna andstæðinga. Skaði sem vélmenni andstæðinga gætu valdið með því að ýta, hrinda, eða flækja sig við telst ekki brot á reglu (G12). Ástæðulaus skaði eða hættuleg tilhögun getur samt sem áður talist brot á (R3), (S1) eða (G1) ef yfirdómari dæmir svo.
+
+> Á mannamáli, svokölluð „wall-bots“ og „cap-bots“ eru lögleg, en slíkar leikáætlanir eru á ykkar eigin ábyrgð.
