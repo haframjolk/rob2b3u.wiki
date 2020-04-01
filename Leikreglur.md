@@ -331,5 +331,5 @@ Brot á þessari reglu teljast brot á (G10) og geta leitt til þess að bandala
 
 **Allar reglur eiga við í sjálfkeyrðu umferðinni.** Brot sem framin eru í sjálfkeyrðu umferðinni sem *hafa ekki áhrif á keppni* en hafa áhrif á niðurstöðu *bónusstiga fyrir sjálfkeyrðu umferðina*, leiða til þess að *bónusinn* verði sjálfkrafa veittur bandalagi andstæðinganna.
 
-a) Lið bera ábyrgð á gjörðum þeirra vélmenna, þar á meðal á meðan á sjálfkeyrðu umferðinni stendur. Brot sem framin eru á meðan á sjálfkeyrðu umferðinni stendur sem *hafa áhrif á keppni* geta orðið til þess að lið hljóti *leikbann*, ef reglan kveður á um það.
+a) Lið bera ábyrgð á gjörðum þeirra vélmenna, þar á meðal á meðan á sjálfkeyrðu umferðinni stendur. Brot sem framin eru á meðan á sjálfkeyrðu umferðinni stendur sem *hafa áhrif á keppni* geta orðið til þess að lið hljóti *leikbann*, ef reglan kveður á um það.  
 b) Ef bæði bandalög brjóta í bága við einhverjar reglur á meðan á sjálfkeyrðu umferðinni stendur, sem hefði haft áhrif á niðurstöðu *bónusstiga fyrir sjálfkeyrðu umferðina* verður enginn *bónus* veittur.
