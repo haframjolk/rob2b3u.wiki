@@ -326,4 +326,11 @@ Minniháttar brot á þessari reglu sem ekki hafa áhrif á keppnina leiða til 
 * Að aftengjast vellinum á einhvern hátt.
 * Að virkja skynjara (m.a. Vision Sensor) á einhvern hátt, jafnvel án snertingar.
 
-Brot á þessari reglu teljast brot á (G10) og geta leitt til þess að bandalag andstæðinganna fái sjálfkeyrða bónusinn. Lið sem hljóta margar viðvaranir geta hlotið *leikbann* ef yfirdómari ákveður það.
+Brot á þessari reglu teljast brot á (G10) og geta leitt til þess að bandalag andstæðinganna fái *bónusstig fyrir sjálfkeyrðu umferðina*. Lið sem hljóta margar viðvaranir geta hlotið *leikbann* ef yfirdómari ákveður það.
+
+### (G11)
+
+**Allar reglur eiga við í sjálfkeyrðu umferðinni.** Brot sem framin eru í sjálfkeyrðu umferðinni sem *hafa ekki áhrif á keppni* en hafa áhrif á niðurstöðu *bónusstiga fyrir sjálfkeyrðu umferðina*, leiða til þess að *bónusinn* verði sjálfkrafa veittur bandalagi andstæðinganna.
+
+a) Lið bera ábyrgð á gjörðum þeirra vélmenna, þar á meðal á meðan á sjálfkeyrðu umferðinni stendur. Brot sem framin eru á meðan á sjálfkeyrðu umferðinni stendur sem *hafa áhrif á keppni* geta orðið til þess að lið hljóti *leikbann*, ef reglan kveður á um það.
+b) Ef bæði bandalög brjóta í bága við einhverjar reglur á meðan á sjálfkeyrðu umferðinni stendur, sem hefði haft áhrif á niðurstöðu *bónusstiga fyrir sjálfkeyrðu umferðina* verður enginn *bónus* veittur.
