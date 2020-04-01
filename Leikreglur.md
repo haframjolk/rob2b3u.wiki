@@ -384,3 +384,7 @@ a) *Bónusstig fyrir sjálfkeyrðu umferðina* eru ákvörðuð strax eftir sjá
 **Verið búin undir minniháttarfrávik vallar.** Stærð vallarhluta getur skeikað um &plusmn;2,54 cm (&plusmn;1.0"). Stærð kubba getur skeikað um &plusmn;2,54 mm (&plusmn;0.10"). Staðsetning kubba í byrjun keppni getur skeikað um &plusmn;3,81 cm (&plusmn;1.5"). Lið eru hvött til að hanna vélmennin sín í samræmi við þessi skekkjumörk. Skoðið viðauka A (Appendix A) fyrir nákvæmari viðmiðunarstærðir og skekkjumörk.
 
 Athugið: Útveggir vallarins eiga alltaf að hvíla ofan á útveggjargúmmífótunum, óhað því hvort búið sé að skera flipana af frauðflísunum.
+
+### (G20)
+
+**Endurtekningar eru leyfðar en sjaldgæfar.** Viðburðarfélagi (Event Partner) og yfirdómari mega boða til þess að keppni sé endurtekin, en þó aðeins ef mikil ástæða þykir til þess.
