@@ -404,3 +404,7 @@ Eldri skilgreiningar, reglur og úrskurðir sem finna má í skjölum og „spur
 2019–2020 „spurt og svarað“-kerfið er EINA opinbera heimildin fyrir úrskurðum sem varða reglur, fyrir utan leiðbeiningarnar. Ef eitthvað stangast á milli leiðbeininganna og annarra fylgiskjala (t.d. dómaraþjálfunarmyndböndum, VRC Hub smáforritinu o.s.frv.) gildir nýjasta útgáfa leiðbeiningaskjalsins.
 
 VRC „spurt og svarað“-kerfið má finna undir slóðinni <https://www.robotevents.com/VRC/2019-2020/QA>.
+
+## Framhald reglna
+
+Reglur sem hefjast á (SG), (R), (T), sem og frekari skilgreiningar á keppnismótum, má finna á ensku í [frumskjali leiðbeiningabæklingsins](https://content.vexrobotics.com/docs/vrc-tower-takeover/GameManual-20190816.pdf). Næsti kafli, **Sérstakar leikreglur**, hefst á bls. 20.
