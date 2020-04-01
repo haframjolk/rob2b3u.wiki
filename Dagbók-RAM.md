@@ -73,3 +73,7 @@
 ## 30. mars 2020
 
 Í dag vann ég áfram í leikreglunum og náði að skrifa það sem nemur fjórum blaðsíðum í upprunalegu leiðbeiningunum, sem ég tel nokkuð gott.
+
+## 1. apríl 2020
+
+Í dag kláraði ég að skrifa almennar leikreglur í leikregluskjalinu. Neðst setti ég inn vísun í frumskjalið til að benda fólki á það vilji það lesa sérstaklar leikreglur, reglur um vélmenni og keppni.
