@@ -346,3 +346,7 @@ d) Leikhlutir sem vélmenni hefur teljast framlenging af viðkomandi vélmenni. 
 Athugið: Vélmenni sem hefur breitt úr sér lárétt til að reyna að loka vellinum, eða er löglega talið vera fyrir toppi turns í varnarskyni, má búast við miklu áreiti af hálfu vélmenna andstæðinga. Skaði sem vélmenni andstæðinga gætu valdið með því að ýta, hrinda, eða flækja sig við telst ekki brot á reglu (G12). Ástæðulaus skaði eða hættuleg tilhögun getur samt sem áður talist brot á (R3), (S1) eða (G1) ef yfirdómari dæmir svo.
 
 > Á mannamáli, svokölluð „wall-bots“ og „cap-bots“ eru lögleg, en slíkar leikáætlanir eru á ykkar eigin ábyrgð.
+
+### (G13)
+
+**Sóknarvélmenni njóta vafans.** Ef sú staða kemur upp að dómarar þurfi að skera úr um eyðileggjandi samverkan varnar- og sóknarvélmennis, eða samverkan sem leiðir til vafasams reglubrots, munu dómarar hallast að sóknarvélmenninu.
