@@ -378,3 +378,9 @@ Minniháttar brot á þessari reglu sem ekki *hafa áhrif á keppni* munu leiða
 **Keppni er ekki lokið fyrr en henni lýkur.** Stig fyrir keppni eru reiknuð strax eftir keppni, þegar allir kubbar, vallarhlutir og vélmenni eru orðin kyrr.
 
 a) *Bónusstig fyrir sjálfkeyrðu umferðina* eru ákvörðuð strax eftir sjálfkeyrðu umferðina, þegar allir kubbar, vallarhlutir og vélmenni eru orðin kyrr.
+
+### (G19)
+
+**Verið búin undir minniháttarfrávik vallar.** Stærð vallarhluta getur skeikað um &plusmn;2,54 cm (&plusmn;1.0"). Stærð kubba getur skeikað um &plusmn;2,54 mm (&plusmn;0.10"). Staðsetning kubba í byrjun keppni getur skeikað um &plusmn;3,81 cm (&plusmn;1.5"). Lið eru hvött til að hanna vélmennin sín í samræmi við þessi skekkjumörk. Skoðið viðauka A (Appendix A) fyrir nákvæmari viðmiðunarstærðir og skekkjumörk.
+
+Athugið: Útveggir vallarins eiga alltaf að hvíla ofan á útveggjargúmmífótunum, óhað því hvort búið sé að skera flipana af frauðflísunum.
