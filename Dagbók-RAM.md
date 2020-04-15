@@ -77,3 +77,7 @@
 ## 1. apríl 2020
 
 Í dag kláraði ég að skrifa almennar leikreglur í leikregluskjalinu. Neðst setti ég inn vísun í frumskjalið til að benda fólki á það vilji það lesa sérstaklar leikreglur, reglur um vélmenni og keppni.
+
+## 15. apríl 2020
+
+Í dag flutti ég þær Wiki-síður sem tilbúnar voru yfir á GitHub Pages-vefinn okkar og lagfærði alla tengla og allt slíkt svo þeir virkuðu þar.
