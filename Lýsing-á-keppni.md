@@ -14,4 +14,4 @@ Tvö bandalög (rautt og blátt), sem hvort samanstendur af tveimur liðum, kepp
 
 ## Leikreglur
 
-Ítarlegri útskýringu á reglum keppninnar má finna undir [Leikreglur](Leikreglur.md).
+Ítarlegri útskýringu á reglum keppninnar má finna undir [Leikreglur](Leikreglur).
